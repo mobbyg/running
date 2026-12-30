@@ -1,41 +1,90 @@
-REM RUN August 1984 - deadline vic20
-REM Reassembled from the magazine's two-column listing in BASIC line-number order.
-REM OCR transcription; inspect source_ocr/ and the scan for uncertain characters or missing wrapped text.
-
-20 REM *[10          SPACES)*
-30 REM    •    DEADLINE          *
-60 PRINT"{SHFT            CLR}(2 CRSR DNS}"
-110 PRINT"13 CRSR DNs)";TAB(6)"{CTRL 9){CTRL                           3 > 111T ANY
+10 REM ************
+20 REM *{10 SPACES}*
+30 REM * DEADLINE *
+40 REM *{10 SPACES}*
+50 REM ************
+60 PRINT"{SHFT CLR}{2 CRSR DNs}"
+70 PRINTTAB(6)"{CTRL 9}{CTRL 4}DEADLINE{CTRL 7}{2 CRSR DNs}"
+80 PRINTTAB(1)"TWO PLAYERS WAIT"
+90 PRINTTAB(1)"AS LONG AS THEY DARE"
+100 PRINTTAB(1)"BEFORE PRESSING KEY."
+110 PRINTTAB(1)"CLOSER YOU GET TO"
+120 PRINTTAB(1)"THE DEADLINE, THE"
+130 PRINTTAB(1)"MORE POINTS YOU GET."
+140 PRINT"{3 CRSR DNs}";TAB(6)"{CTRL 9}{CTRL 3}HIT ANY KEY"
+150 PRINTTAB(4)"{CTRL 9}FOR FIRST ROUND{CTRL 7}"
 160 GET A$:IF A$="" GOTO 160
+170 PLAYER=1
+180 FOR N=1 TO 2
 190 PRINT"{SHFT CLR}{2 CRSR DNs}"
-220 INPUT          PLAYER$(N)
+200 PRINTTAB(1)"ENTER NAME OF"
+210 PRINTTAB(1)"PLAYER #";N
+220 INPUT PLAYER$(N)
 230 NEXT N
-240 PRINT"{SiJFT CLR}"
-270 PRINT"(3 CRSR DNs}";TAB(6)"{CTRL 9){CTRL                           31HIT ANY
+240 PRINT"{SHFT CLR}"
+250 PRINTTAB(1)"IT IS NOW"
+260 PRINTTAB(1)PLAYER$(PLAYER);"'S TURN."
+270 PRINT"{3 CRSR DNs}";TAB(6)"{CTRL 9}{CTRL 3}HIT ANY KEY"
+280 PRINTTAB(4)"{CTRL 9}FOR NEXT ROUND{CTRL 7}"
+290 GET A$:IF A$="" GOTO 290
+300 PT=INT(RND(1)*500)+100
 310 POKE 36878,15
-340 POKE       36876,0
-350 GET       A$
+320 FOR N=1 TO PT
+330 POKE 36876,255
+340 POKE 36876,0
+350 GET A$
+360 IF A$<>"" GOTO 470
+370 PRINTTAB(8)N
+380 NEXT N
 390 GOSUB 740
-400 PRINT"(SHFT CLR}{2
-450 GOTO       570
+400 PRINT"{SHFT CLR}{2 CRSR DNs}"
+410 PRINTTAB(1)"SORRY, SPORT. TIME{CRSR DN}"
+420 PRINTTAB(1)"HAS RUN OUT. YOU LOSE{CRSR DN}"
+430 PRINTTAB(1)PT;" POINTS.{2 CRSR DNs}"
+440 GA=-PT
+450 GOTO 570
 460 GOTO 570
-490 IF
-580 IF PP(PLAYER)>499 GOTO 660                              A
-600 PRINT"{3 CRSR DNs)";TAB(6)"(CTRL 9((CTRL 3U1IT ANY     I                                                        ^^ m
-620 GET A$:IF A$=""                   GOTO 620                                                           I      ■■wV
-630 IF    PLAYER=1            THEN    PLAYER=2:GOTO      240
-660 PRINT"{SHFT CLR}(3                  CRSR DNs)"
-670 GOTO     280
-670 GOSUB 810                                                                                   790     POKE     36876 ,0
-710 GET A5:IF A$="" GOTO 710                                                                        830 FOR M=18 0 TO 235                          STEP   2
-720 IF A$="Y" THEN RUN                                                                             840 POKE 36876 rM
-730 GET A$:IF A$="" GOTO 730
-730 PRINT"{SHFT CLR}"                                                                               850 FOR N=1 TO 10
-740 IF AJ="Y" THEN RUN
-740 POKE 36878,15                                                                                   860 NEXT N
-750 PRINT"{SHFT CLR}"
-750 FOR L=130 TO 254                                                                               870 POKE 36876 .fl
-770 NEXT L                                                                                          890     POKE     36871) ,0
-780 POKE 36878,0                                                                                    900     RETURN
-810 POKE VOLUME,15
-820 POKE VCE,0
+470 GOSUB 740
+480 PRINT"{SHFT CLR}"
+490 IF INT(PT/2)>N THEN PRINTTAB(1)"SORRY, SPORT.{CRSR DN}"
+500 PRINTTAB(1)"YOU GOT UP TO{CRSR DN}"
+510 PRINTTAB(1)N;" AND COULD{CRSR DN}"
+520 PRINTTAB(1)"HAVE GONE AS FAR AS{CRSR DN}"
+530 PRINTTAB(1)PT;". YOU GET SOME{CRSR DN}"
+540 DF=PT-N
+550 GA=N-DF
+560 PRINTTAB(1)GA;" POINTS.{CRSR DN}"
+570 PP(PLAYER)=PP(PLAYER)+GA
+580 IF PP(PLAYER)>499 GOTO 660
+590 PRINTTAB(1)"YOUR SCORE:";PP(PLAYER)
+600 PRINT"{3 CRSR DNs}";TAB(6)"{CTRL 9}{CTRL 3}HIT ANY KEY"
+610 PRINTTAB(4)"{CTRL 9}FOR NEXT ROUND{CTRL 7}"
+620 GET A$:IF A$="" GOTO 620
+630 IF PLAYER=1 THEN PLAYER=2:GOTO 240
+640 PLAYER=1
+650 GOTO 240
+660 PRINT"{SHFT CLR}{3 CRSR DNs}"
+670 GOSUB 740
+680 PRINTTAB(2)PLAYER$(PLAYER);" WINS!!!{CRSR DN}"
+690 PRINTTAB(2)"WITH ";PP(PLAYER);".{2 CRSR DNs}"
+700 PRINTTAB(4)"{CTRL 9}{CTRL 6}PLAY AGAIN?{CTRL 7}"
+710 GET A$:IF A$="" GOTO 710
+720 IF A$="Y" THEN RUN
+730 PRINT"{SHFT CLR}"
+740 POKE 36878,15
+750 FOR L=13 TO 254
+760 POKE 36876,L
+770 NEXT L
+780 POKE 36878,0
+790 POKE 36876,0
+800 RETURN
+810 POKE 36878,15
+820 FOR L=1 TO 10
+830 FOR M=180 TO 235 STEP 2
+840 POKE 36876,M
+850 FOR N=1 TO 10
+860 NEXT N
+870 POKE 36876,0
+880 NEXT L
+890 POKE 36878,0
+900 RETURN
