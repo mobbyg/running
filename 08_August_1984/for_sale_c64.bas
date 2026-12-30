@@ -1,18 +1,36 @@
-REM RUN August 1984 - for sale c64
-REM Reassembled from the magazine's two-column listing in BASIC line-number order.
-REM OCR transcription; inspect source_ocr/ and the scan for uncertain characters or missing wrapped text.
-
-1 REM:{7       SPACES}GENERATES                       3   INCH       X    5    INCH
-2 REM:(11         SPACEs}FOR               SALE       SIGN
-3 REM:
-4 REM:(5       SPACEs}A$           =       STRING         TO    BE       PRINTED
-5 REM:15       SPACES)B$           =       BORDER         CHARACTER
-7 REM:15       SPACEs)G$           =       GRAPHICS COMMAND
-13 REM:(4          SPACES)SL           =    STRING          LENGTH
-14 REM
-15 REM
-100 PRINT"{SHFT CLRH5 SPACES I-FOR SALE-{CRSR DN}"
+80 X$=CHR$(14):G$=CHR$(8):N$=CHR$(15)
+90 B$=CHR$(191):NL=7:LL=25
+100 PRINT"{SHFT CLR}{5 SPACES}-FOR SALE-{CRSR DN}"
 110 PRINT" YOU HAVE ";NL;" LINES"
-120 PRINT" OF "jI.L-2;11 CHARACTERS.(CRSR DN}"
-170 PRINT" LINE TOO LONG                      :       REDO"
-190 NEXT      LI
+120 PRINT" OF ";LL-2;" CHARACTERS.{CRSR DN}"
+130 FORLI=1TONL
+140 INPUT AD$(LI)
+150 IF LEN(AD$(LI))<=LL-2 GOTO190
+160 POKE36878,15:POKE36876,200
+170 PRINT" LINE TOO LONG: REDO"
+180 POKE36878,0:GOTO140
+190 NEXT LI
+200 REM *** DO THE OUTPUT ***
+210 OPEN1,4
+220 R$=B$:GOSUB2100:R$="                      ":GOSUB2100
+230 GOSUB1000:FORLI=1TONL
+240 GOSUB2100:GOSUB1400:GOSUB2100
+250 NEXT LI
+260 GOSUB1000:GOSUB2100:R$=B$:GOSUB2100
+270 INPUT"{SHFT CLR}ANOTHER COPY";C$
+280 IF LEFT$(C$,1)="Y" GOTO220
+290 CLOSE1:END
+1000 REM *** DRAW 3 BLANK LINES ***
+1010 R$="    ":FORQ=1TO3:GOSUB2100:NEXTQ:RETURN
+1400 REM *** ASSEMBLE AN OUTPUT LINE ***
+1410 SL=LEN(AD$(LI))/2
+1420 C$="":FORN=1TOINT(((LL-1)/2)-SL)
+1430 C$=C$+"        ":NEXTN:C$=C$+AD$(LI)
+1440 FORN=0TO(LL-SL)/2:C$=C$+"                              ":NEXTN
+1450 C$=LEFT$(C$,LL-1)
+1460 A$=N$+B$+X$+C$+N$+B$+G$:PRINT#1,A$
+1470 RETURN
+2100 A$=N$+B$
+2110 FORQ=1TO(2*LL)-2:A$=A$+R$:NEXTQ
+2120 A$=A$+B$+G$:PRINT#1,A$
+2130 RETURN
