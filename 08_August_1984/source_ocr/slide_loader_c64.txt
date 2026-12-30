@@ -1,0 +1,145 @@
+===== PRINTED PAGE 98 =====
+You'll be able to follow this pruning
+                                                                                           process when you play the game, since
+                                                                                           the program places the moves it's con
+                                                                                           sidering on the screen.
+                                                               I—I—I—I—I—I
+                                                                                           The Program
+                                                            B I• Ia I• Ix Ix I
+                                                                                             To load and play the game, you need
+                                                               I    1    I    I   I    I
+                                                                                           only enter the Basic listings. The first
+                                                            C 1 * i :>:: I • I <& l ai !
+                                                                                           Basic program (Listing 1). consisting
+                                                                                           mostly of Data statements, Pokes the
+                                                            D IXIX I          IX I     I   machine language needed by the game.
+                                                                                           The second program (Listing 2) plays
+                                                               I    I    I    I   1    I
+                                                                                           the game.
+                                                            E 1X1X1           I    I   I
+                                                                                              Listing 2 begins by protecting the ma
+                                                               I    L    I-   I-.—L    J
+                                                                                           chine code. Then it gets the game tree's
+                          OM     HIGHER
+                                                            Fig.   I.   Sample pro         depth of search by asking you to choose
+                           IN    TREE                                                      a level.
+                                                            gram output.
+                                                                                             The variable CC, initialized in line
+                                                                                           90, counts the moves made by (he com
+                                                                                           puter while it is playing randomly. The
+                                 O    <=5              PLRVER
+                                                                                           control for random moving is in line
+                                                                                           280. The variable BQ is the move num
+                                                                                           ber, which is needed by the subroutine
+                                                                                           that updates the screen and internal
+                0-.7     0-5     0>= O?        0? OPPONENT                                 game boards.
+                                  I—pi
+                                                                                             Lines    100-120 decide which player
+                                                                                           starts. AQ is a code for the current
+                                                                                           player; 1 is you and - I is the computer.
+                                                                                           Line 130 is executed if the computer
+                         02      OS      O?    O';-'   PLRVER                              moves first; it sets up the game board
+                                                                                           and makes the computer's first move.
+         Fig. 2. Game tree, which represents a possible sequence of moves.                 Line 140 sets up the game board if you
+                                                                                           move first.
+                                                                                             Lines 150-240 obtain a player's
+                                                                                           move, recode it for the routine that up
+of your opponent's best possible moves.       When you find that this value is 8, then     dates the board and then call that
+  If you search six levels ahead, you'll      you can say that the value of the posi       routine.
+have 1,000,000 sequences at which to          tion just above it (its parent) can't be       The game board is coded in memory
+look. Clearly, this is a icdious task even    better than -8 for your opponent.            in the 25 bytes starting at location 28672
+for a computer. Fortunately, there's a          Since your opponent already knows          (A in line 470). When the search routine
+way of eliminating most of the possible       he has belter moves, including one with      is called, it calls itself recursively. It
+sequences—it's called pruning the game        a value of - 5, there is no need io con      needs up to eight copies of the game
+                                              tinue evaluating the other possibilities     board, depending on the level you
+tree.
+   For example, consider Fig. 2. Sup          (children) of the position. At this point,   choose. These are located in the 200
+pose it represents your knowledge about       you can prune the game tree, that is,        bytes beginning at location A.
+a particular pan of a game tree just as       stop considering the -8 position and             The board evaluation routine, called
+you finish finding the value of the sec       move on to the position to its right in       from the Basic program by SYS RT in
+ond game position in the bottom row.          the figure.                                   lines 260 and 320, needs to know which
+98 / RUN August 11184
+
+
+===== PRINTED PAGE 99 =====
+You must match wits
+                                                  against               the                      C-64                       in
+                                                  placing five tokens in
+                                                  a row—either verti
+                                                  cally, horizontally or
+                                                  diagonally—on                                                     the
+                                                  game board.
+
+of these eight boards it is supposed to           used, since A is not a Basic dimensioned
+                                                                                                                                                Note: If you want the assembly lan
+evaluate. This is die purpose of location         array.
+                                                                                                                                                guage version, to understand how the
+LZ, which is Poked in lines 260 and 320.            Finally, the last few lines at 1080-                                                        evaluation algorithm works, send your
+  The evaluation routine returns a l in           1130 print the score and provide for a
+                                                                                                                                                request With a self-addressed stamped
+location CZ, if you have live in a row;           continuation of the match. 1 have found
+                                                                                                                                                envelope lo RUN editorial office, SO
+otherwi.se,    il   returns    a 0.    Location   the    match     at       level           6     to       be       pretty
+                                                                                                                                                Pine St., Peterborough, NH 03458.
+CZ+ 1 is the return for the computer,             uneven—in the computer's favor.                                               [S
+so lines 260 and 270 check to sec if there
+is a winner. S4 and T4 keep track of the
+number of wins for each player.                                         Listing I. Loads machine code for the Slide game.
+  Line 290 calls the tree-search routine
+                                                        5    REM   LOADS                MACHINE                    CODE             FOR             SLIDE                   GAME.
+that selects the computer's move. BQ Ls                 10      DATA    162             ,    20        ,       169          ,       0 ,             1 57            ,       200             ,        12          ,       202
+the move picked; if the computer has                    20      DATA    16          ,       250        ,       174          ,       225                     112             ,       24          ,    105             ,       25
+only losing moves, you force move 1 in                  30      DATA    202             ,       16     ,       251          ,       168                     136             ,       169                  4       ,       141
+line 300.     Line 310 then       updates the           40      DATA    220             ,       112        ,       169          ,       0 ,             141             ,       218             ,    112             ,       141
+
+board. Lines 320-340 check for a win                    50      DATA    219             ,       112        ,       169          ,       4       .       141             ,       221             ,    112             ,       185
+                                                        60      DATA    0       ,       1 11       ,       240          ,       56          ,       ' 6         ,       2       ,       169          ,       2
+ner and then cycle back for the next
+                                                        70      DATA    170             ,       202        ,       254          ,       218             ,       112             ,       169          ,       0       ,       24
+move. Lines 350-360 contain the logic
+                                                        S0      DATA    125             ,       223        ,       112          ,    109 , 221 , 112 , 142 , 222
+for a random move by the computer.                      90      DATA    112             ,       170        ,       254          ,    204 , 112 , 174 , 222 , 112
+  The subroutine at            370-520 sets a           100      DATA       173             ,    220           ,    112             , 20! , 221 , 11: , 208 , 3
+number of constants: S, the starting                    110      DATA       254             ,    21 4          ,    112             ,       16'             ,       1       ,       56          ,    237             ,       221
+
+location of the screen; DN, the screen
+                                                        120      DATA       11 2            ,    205           ,    220             ,       11;             ,       208             ,       3            254             ,       216
+                                                        130      DATA       11 2            ,    254           ,    202             ,       11:             ,       136             ,       20f          ,       221             ,    112
+width; MR and MC, the starting row
+                                                        140      DATA       16          ,       189        ,       169          ,       5       ,       205             ,       218             ,    112             ,       208
+and column for the game board on the                    150      DATA       s       ,       169        ,       1    .       1 41            ,       200             ,       1 12            ,       76       ,       131
+screen;   LC, the starting screen RAM                   16J      DATA       96          ,       205        ,       219          ,       112             ,       208             ,       5       ,    169.1
+location for the board; D2, twice the                   170      DATA       141             ,    201           ,    112        ,            20*             ,       220             ,       112          ,       16          ,       146
+screen width; and the characters used to                18!      DATA       162             ,    9     ,       160          , 4             ,           89          ,       204             ,        12          ,       201
+draw the board.                                         190      DATA       5       ,       208        ,       5 ,          1 69            ,       '       ,       141             ,       20-          ,       112
+                                                        200      DATA       202             ,    136           ,    16          ,
+                                                                                                                            112 , 201   240             ,       189             ,       204          ,
+  Certain vital memory locations are
+                                                        21 f!    DATA       5 ,             208 , 5 , 1 69 , ' , 141 , 200 , 112
+given symbolic names in line 470. In line               220      DATA       202             , 16 , 241  , 169 , 5 , 160 , 1 , 205
+510, the internal board at level 0 in array             23K      DATA       214             , 112 , 208 , 3    1 40 , 200  112 , 205
+A is initialized. Line 510 is also executed             240      DATA       215             , 112 , 208 , 3    140 , 201   112 , 205
+before each new game.                                   250      DATA       216             ,    112           ,    208             ,       3               1 40            ,       200                  112             ,       205
+                                                        260      DATA       217             ,    112           ,    208             , 3                     1 40            ,       201                  112             ,       96
+  The     subroutine      in   lines   530-710
+                                                        270      DATA       169             ,    3     ,       141          ,       250                     112             ,       174                  254             ,       112
+builds the screen, using the symbolic                   280      DATA       189             ,    226           ,    112             ,       188             ,       236             ,       112          ,       141             ,    235
+parameters set up by the initialization                 290      DATA       112             ,    136           ,    152             ,       201             , 5             ,       16          ,    54          ,       24
+routine. The routine in lines 720-1070                  300      DATA       109             ,    235           ,    112             , 16{                   , 3             ,       170                  238             ,       250
+updates the board after a move. The                     310      DATA       112             ,    189           ,    0       ,       111                     240             ,       11          ,    232             ,       232
+                                                        32?      DATA       232             ,    232           ,    232             .       13(             ,       16          ,       240          ,       238             ,       250
+level 0 board in array A is looked at by
+                                                        330      DATA       112             ,    206           ,    250             ,       112             ,       240             ,    20          ,       138             ,       168
+this routine. Peeks and Pokes must be
+                                                        340      DATA       136             ,    136           ,    136             ,       136             ,       136             ,       185          , 0             ,       11
+                                                        350      DATA       157             ,    0     ,       111          ,       152                     170             ,    206                     250             ,       112
+                                                        360      DATA       208             ,    238           ,    76          ,       83                  97          ,       200 ,                233             ,       5
+                                                        370      DATA       168             ,    173           ,    235             ,       112             ,       136             ,       48       ,       5       ,       24
+              RUN It Right                              380      DATA       105             ,    5 ,           16       ,       248             ,       160             ,       0       ,       1' 10        ,       250
+                                                        390      DATA       11 2            ,    160           r    3       ,       170                     189             ,       0       ,        11          ,       240
+              Commodore 64                              400     DATA        7       ,       238        ,       250          ,       112                     232             ,       136                  16          ,       244
+
+
+
+
+                                                                                                                                                                                                    RUN August 1984 / 99

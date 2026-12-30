@@ -1,0 +1,93 @@
+===== PRINTED PAGE 29 =====
+Display of the numbers is just a
+For... Next loop, from 1 to PT, using a                                      Listing 1. Deadline program for the C-64.
+sound routine at line 770 (line 740 in ihe
+                                                 10    REM    **♦***♦•****
+VIC-20 listing). A GET AS line pauses
+                                                 20    REM    *(10       SPACES}*
+only if a key is pressed.
+                                                 30    REM    *   DEADLINE          *
+  Wailing too long results in the gain,
+                                                 40    REM    *{10       SPACES}*
+GA, becoming a minus value. Pressing             50    REM    ********♦+**
+a key causes the program to calculate            60    POKE 53281,1
+the   difference   between   high    number      70    VOLUME=54296
+reached and possible high, and awards            80    VCE=54273
+                                                 90 POKE 54276,33
+points on that basis.
+                                                 100 PRINT"tSHFT CLR}{2 CRSR DNs)"
+  After each turn, if the variable,
+                                                 110 PRINTTAB(12)"(CTRL 9}(CTRL 4)DEADLINE(CTRL                                 7)(2 CRS
+Player, was 1, it becomes 2, and vice                   R    DNs)"
+versa, effectively bringing the next             120    PRINTTABI8             'TWO PLAYERS WAIT"
+player on board. Several clever sound            130    PRINTTABIB             'AS LONG AS THEY DARE"
+routines were added to this game to              140    PRINTTABIB             'BEFORE     PRESSING KEY."
+
+make it more fun.                                150    PRINTTABIB             'CLOSER     YOU GET TO"
+                                                 160    PRINTTABI8             'THE DEADLINE,        THE"
+  As in recent months, we're offering
+                                                 170 PRINTTABI8                'MORE POINTS YOU GET."
+suggestions on how you might change              180 PRINT"(3                     DNs}";TABO2)"[CTRL               9} {CTRL    3)HIT ANY
+the rules of Deadline to add variety and              KEY"
+excitement. How about adding a line              190    PRINTTAB(10)"(CTRL 9}FOR                   FIRST    ROUND(CTRL         7)"
+that will produce a different upper or           200 GET A$:IF AS=""                    GOTO 200
+                                                 210    PLAYER=1
+                                                 220    FOR N=1 TO             2
+                                                 230    PRINT"{SHFT CLR}(2 CRSR DNs)"
+                                                 240    PRINTTAB(8)"ENTER NAME OF"
+                                                 250    PRINTTABIB)"PLAYER #";N
+                                                 260    INPUT          PLAYER$(N)
+      Hitting a key too soon                     270 NEXT N
+                                                 280 PRINT"[SHFT CLR}"
+            can be disastrous,                   290 PRINTTAB(8)"IT IS NOW"
+                                                 300 PRINTTAB(8)PLAYER$(PLAYER);'"S TURN."
+       but waiting too long                      310    PRINT"{3             CRSR   DNs)";TAB(12)"(CTRL            9}(CTRL     3JHIT ANY
+                                                         KEY"
+                is worse.
+                                                 320 PRINTTAB(10)"{CTRL 9}FOR NEXT ROUND(CTRL                                 7}"
+                                                 330 GET A$:IF A$="" GOTO 330
+                                                 340 PT-INT(RND(1)*500}+100
+                                                 350    FOR       N=1    TO PT
+                                                 360    GOSUB          770
+                                                 370    GET       A$
+lower limit for each game played? In             380    IF A$<>""             GOTO 490
+                                                 390    PRINTTAB(16)N
+other words, program the computer to
+                                                 400    NEXT N
+select numbers no lower than 200—or              410    GOSUB          770
+as low as 50! Or make it choose num              420    PRINT"(SHFT CLR}{2 CRSR DNs)"
+bers that will be no higher than 600 or as       430    PRINTTAB(8)"SORRY, SPORT. TIME(CRSR DN}"
+high as 1000.                                    440    PRINTTAB(8)"HAS RUN OUT.YOU LOSEfCRSK DN}"
+  Within each game, the Emits should             450    PRINTTAB(8)PT;" POINTS.(2 CRSR DNs)"
+                                                 460    GA=-PT
+always remain the same. This will give
+                                                 470 GOTO 590
+the players an opportunity to try and
+                                                 480 GOTO 590
+guess what limits have been established          490    GOSUB          770
+for that game. However, the limits will          500 PRINT"(SHFT CLR}"
+change from playing to playing, so the           510    IF    INT(PT/2)>N THEN              PRINTTAQf8)"SORRY,            SPORT.(CRSR
+game will always be new and interesting.                DN)"
+  For another variation, have the com            520    PRINTTAU(8)"YOU GOT UP TOICRSR DN}"
+                                                 530    PRINTTAB(8)N;" AND COULD(CRSR DN}"
+puter choose the winning point total at
+                                                 540 PRINTTAB(8)"HAVE GONE AS FAR AS(CRSR DN)"
+random each game. Instead of fixing it
+                                                 550 PRINTTAB(8)PT;". YOU GET SOME(CRSR DN)"
+at 500, allow the computer to change             560    DF=PT-N
+the   winning total    to    400    for   some   570    GA=N-DF
+games, 800 for others. But don't tell the        580 PRINTTAB{8)GA;"POINTS.(CRSR DN)"
+players what the goal is. Thai way, not          590    PP(PLAYER)=PP(PLAYER)+GA
+                                                 600    IF PP(PLAYER)>499 GOTO 680
+only will they have to guess what num
+                                                 610    PRINTTAB(8)"YOUR SCORE:";PP(PLAYER)
+ber to stop at—but at how many more
+                                                 620    PRINT"{3 CRSR DNs ) " ;TAB( 12 ) " {CTRL 9HCTRL 3}HIT ANY
+points they need to accumulate to win.                   KEY"
+  For hints on how to command the                630    PRINTTAB{11)"{CTRL 9}FOR NEXT ROUND{CTRL 7>"
+Commodore 64 or VIC-20 to choose a               640    GET ASlIF A$ = "" GOTO 640
+number in a given random range, exam             650    IF PLAYER=1 THEN PLAYER=2:GOTO                       280
+                                                 660    PLAYER=1
+ine line 340 (line 300 in the VIC-20                                                                                (continued on page 122)
+listing).                                   ll
+                                                                                                                         RUN Augmi 1084 / 29

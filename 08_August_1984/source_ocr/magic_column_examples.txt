@@ -1,0 +1,175 @@
+===== PRINTED PAGE 15 =====
+Back in March, we noted that Magic seeks tricks from              the listing. Pressing the stop key will terminate it.
+diverse geographical locations. By now you can see our sor            To load a program while using the Wedge, just get its di
+cery seeking seems somewhat successful—we've printed                rectory entry on screen, then press the stop key. Move your
+tricks from every state in the U.S., not to mention an ever         cursor to the first position on the same line as the directory
+growing group of tricks from other lands. RUN'S {CTRL               entry, then type a slash or an up arrow. Press the return
+2} magic seems to have everyone under its spell, and the            key, and, presto, your program will load. If you used the
+situation shows no signs of {CTRL 9}ing.                            up-arrow key, your program will run automatically.
+  Rumor has it thai even the astronauts run for RUN as                                                               Hiram Rivera
+soon as they CHR$(13) CHR$(19) from CHR$(32), but of                                                                StiUwater, OK
+course we have no way of knowing for sure. We can verify
+the answer to last month's word trick: the hidden incanta                        Disk   buyer's guide—When         buying     floppy
+tion is somersault.                                                 disks, look at the exposed part of the disk around the center
+  This month, Atari users gave us some tricks. So did               hole. Quality disks have a clear or colored reinforcement
+shamans of the Commodore stripe, and here are their au              ring in this area, to protect them from wear caused by the
+gust efforts:                                                       disk drive. Disks without the protective ring might not last
+                                                                    as long.
+
+$AA          Debugging tip—You can check the status of
+                                                                                                               RusseD P. Marsella
+                                                                                                                       Lincoln, RI
+any variable in your program, at any point in the program,
+by pressing the stop key {nor stop/restore!), then typing
+PRINT, the variable name and hitting the return key. The
+                                                                    SAF          Making boots—When you want to easily load
+                                                                    and execute a machine language program, a small Basic
+computer will print the current value of that variable. You
+                                                                    program called a boot can be very helpful. There's a little
+can print as many values as you need, or even change val
+                                                                    trick to bootmaking; its necessity is illustrated in the follow
+ues, then restart your program by entering CONT.
+                                                                    ing program, which will never get to iine 20.
+                                                 Michael Berry
+                                                                    10LOAD"WAND",8,1
+                                                   Kewanee, IL
+                                                                    20SYS49152
+
+!J>Ab           Son of BURROW—For an amazing surprise                 Line 20 will never be executed because the Program
+on your C-64 or VIC, try entering POKE 214,30 while in              mode Load command causes a program to be loaded, then
+Direct mode. Then hold down the CRSR DN key and                     immediately starts executing whatever Basic program is in
+watch what happens. Don't worry, the screen will return to          memory, retaining the values of all variables from the pre
+normal after you've held the key down awhile.                       vious run.
+                                                                      So line 10 will load WAND, then the computer will exe
+                                              David D. Panzer
+                                                                    cute line 10, which will again load WAND and so on, ad in-
+                                                 Ft. Knox, KV
+                                                                    Jinilum, The following program will run properly, since it
+                                                                    includes a test to see whether the Load command has been
+             Scratch remover—The 1541 User's Manual
+                                                                    executed.
+says the following form of the Load command will cause
+                                                                    10 IF TEST = 0 THEN TEST = 1 : LOAD"WAND".8,1
+the last program accessed on the disk to be loaded.
+                                                                    2OSYS49152
+LOAD '""',8
+                                                                      When you type RUN, all variables, including TEST, will
+  This command is also useful in recovering a program file          be set to zero. The If.. .Then will succeed, TEST will be set
+inadvertently scratched, providing no other programs have           to I and WAND will be loaded. When line 10 is executed
+been accessed from that disk since the deletion occurred.           again, the If.. .Then will fail, so control will transfer to
+This worked very well with my VIC-20 and should work
+                                                                    line 20 and the SYS will be performed.
+equally well for the C-64. To test this trick, try the following.
+                                                                                                                    Errol L iso lib fie
+• Set up a short test program.
+• Save the program to disk.                                                                                    Salt Lake City, UT
+• Execute the Verify command to ensure the disk copy is
+all right.                                                          $BO          More on connectors—Male pc edge connec
+ • Type NEW to delete the program from RAM.                         tions for the expansion ports can be made from pc bread
+• Delete the disk version of the program.                           boards. For the VIC-20, Radio Shack bread-board
+• List the disk directory to verify the program has been            276-152, 44-pin, .156 spacing will fit perfectly.
+deleted.                                                               For the 64, Vector makes a bread-board, 3719-1, which
+• TypeLOAD"*",8                                                     has 72 pins on .100 inch spacing and can be cut down to fit.
+• Type     LIST to    verify that    the   program has      been    Another source of expansion-port connectors is blown car
+recovered.                                                          tridges (see your dealer).
+  Now the program is ready to save to disk again,                                                               William C. LaRue
+                                                 0. F. Brissctte                                                        Boise, ID
+                                                 Pawtucket, Rl
+                                                                    J))D 1       Saving machine language—You do not need a
+$ AD Wedge tricks—When using the C-64 Wedge,                        monitor program to save a machine language program or
+if you hit the space bar while listing your directory, the          block of data stored in RAM. First determine the starting
+scrolling will stop. Hitting the space bar again will resume        and ending addresses of the memory block you wish to
+
+
+                                                                                                               RUN August 1984 / 15
+
+
+===== PRINTED PAGE 16 =====
+save, then add 1 to the ending address. Poke the low and         printer will slop, with the lighted paper advance button
+  high bytes of the starting address (HI = INT(AD-                 flashing an Out of Paper warning.
+  DRESS/256); LO = ADDRESS -256*HI) into memory                       To get the rest of your lines on the paper, simply slip a
+  locations 43 and 44. (The low byte goes into 43 and the high     blank sheet in the paper feed behind the sheet you're print
+  byte goes into 44.)                                              ing to. Make sure the left side lever is set to the friction po
+    Nexi, Poke the low and high bytes of the end address in        sition and feed the spare sheet as far as you can. Now press
+  to memory locations 45 and 46, respectively. Finally, save       the blinking paper advance button. Printing will continue,
+  the block with the usual Basic command: SAVE"program-            and you'll have all your lines on a single sheet.
+  name",8. When the Save is finished, you must reset your                                                            Don Morgan
+  computer, since your Pokes have hopelessly upset some im                                                         Parsippany, NJ
+  portant Basic pointers.
+                                                     J. Winnie                 1526 printer tip—When using the 1526 printer
+                                                      Kila, MT     and the 1541 disk drive, there is a tendency for the disk
+                                                                   drive to hang up with a Searching for XXX message on the
+
+  $B2           Improved automatic Save routine—When you
+                                                                   screen, Noihing seems to help except turning the system off
+                                                                   and back on.
+  are developing a program and regularly putting new ver
+                                                                     I've found the trouble to be with the sequence in which
+  sions onto the disk, you can automate saving and backing
+                                                                   the various units are turned on. The manuals recommend
+  up by using the following lines.
+                                                                   you turn the computer on last, but if you have this prob
+  59999 END
+                                                                   lem, disregard the manuals and turn the printer on last. For
+  60000 PN$ = "proeramnami:":OPEN 15,8,15
+                                                                   me, that is the secret to avoiding disk hangups.
+  60010 PR[NT,¥l5,"S0:" + PNS + ".BKUP>'
+  60020 PRINT ff!V'R0:11 + PNS+ ".BKUP = " +                                                                 Barney H. Roberts
+          PNS                                                                                                      Huntsville, AL
+  60030 CLOSE !5
+  60040 SAVE PNS.8                                                 SB7           ML monitor hard copy—The following simple
+    When you're ready to save your latest version, just enter      line will cause a machine language monitor's output,
+  GOTO 60000. Lines 60000-60020 will rename the previous           prompts and all, to be printed on your printer.
+  ly saved version as a backup, and line 60030 will put the        OPEN 4,4 : CMD4 : SYS xxxx : PRINT*! : CLOSE4
+  current version onto the disk. Of course, "programname"
+                                                                   The xxxx refers to whatever SYS number activates your
+  must contain eleven or fewer letters.
+                                                                   monitor. When you press the return key, screen output will
+                                                 James Llanos      be directed to the printer instead.
+                                                Ketchikan, Ah         I've used this with Hesmon, Minimon, Micromon, Mon
+                                                                   itor SOCOO, Monitor $8000 and Supermon64.Vl, all with
+  SB3           Defeating program protection—If you ever try       excellent results. With Supermon, and perhaps with others,
+  to list a program and the listing terminates suddenly with an    you must first run the monitor, exit back to Basic with the
+  empty REM statement followed by a Syniax error, the              X command, then use the command line above.
+  cause is a shifted L following the REM. You can clear up
+                                                                                                                      Dale Sowed
+  the list disable by moving the cursor to the colon, then using
+                                                                                                                   Senatobia, MS
+  the space bar to delete the colon and the REM.
+    Your program should then list perfectly, and unless the
+  program protector was especially sneaky, it should run per       SB8         Easy Script trick—Working with Easy Script,
+  fectly, as well.                                                 I have learned to appreciate more and more the power of
+                                                                   this program. It even plays music! To hear it, go into Com
+                                                   Paul James
+                                                                   mand mode by pressing the fl key. Once in the Command
+                                                Cleveland, TN
+                                                                   mode, hold down the CTRL key while you press the 3 key.
+                                                                   Incredible!
+                Printer hint—When you know you will be
+                                                                                                                   Steven Cavener
+  making a printed copy of a program you are writing, use
+                                                                                                            Oklahoma City, OK
+  character codes (CHRS) for such functions as Screen Clear
+  and CRSR DN, so your printout will not be muddled with
+  unreadable black dots.
+                                                                   $B9           Screen dump—The following short program
+                                                                   works on a C-64 with an Alphacom printer, but should also
+    Screen Clear, for example, would be PRINTCHR$(147).
+                                                                   work or be easily adapted to other printers.
+  It may cost a bit more memory, but it will make your pro
+  gram easier to read and debug.                                   10 OPEN4,4,7:FORN = HE4TO2023:P = PEEK(N)
+                                                                   20 1FP< 32ORP >95THENP = P + 64:OOT040
+                                                 D. Mataconis
+                                                                   301I'P>63ANDP<96THENP = P + 32
+                                               Piscalaway, NJ      40 PRINT#4,CHR$(P);:NEXT:CLOSE4
+
+                                                                     In the Open statement, the 7 calls for upper-/lowercase
+                1526 printer tip—One advantage of the Com          mode. An 8 here will print the uppercase /graphics mode.
+  modore 1526 printer is that it can be used with single sheets    The If.. .Then statements convert screen codes to ASCII
+  of paper. But you may not get as many lines on a single          codes.
+  sheet as you do when you use fanfold paper and tractor             The program can be typed in or loaded and then run off
+  feed.                                                            the screen with the cursor. Compose anything you desire
+    When you get towards the bottom of the single sheet, the
+                                                                                                            (continued on p. 118)
+
+16 / RUN August 1984

@@ -1,0 +1,188 @@
+===== PRINTED PAGE 122 =====
+Circle 278 on Hoadci Seivlcu card.
+
+
+
+  Data Base Systems                                        (from page 29)
+                                                              670 GOTO     280
+          For COMMQ0QRE84™                            '       680     PRINT"{SHFT               CLRH3 CRSR DNs 1 "
+                 DISK BASED                                   690 GOSUB 770
+                                                              700 PRINTTAB<8)PLAYERSI PLAYER) ; "WINS! i i(CRSR DN}"
+     SYSTEMS AVAILABLE FOR
+                                                              710 PRINTTAB(8)"WITH ";PP(PLAYER);".(2 CRSR DNs}"
+                                                              720 PRINTTAI3(10)"(CTRL 9}{CTRL 6JPLAY AGA1N?{CTRI,
+                                                              730 GET A$:IF A$="" GOTO 730
+           Home invent
+                                                              740 IF AJ="Y" THEN RUN
+           Ten Returns
+                                                              750 PRINT"{SHFT CLR}"
+           Rental Managamwt                                   760 END
+           Renotd/Tapc Collections                            770 POKE VOLUME,!5
+           Mailing List Set                                   780 POKE 54276,33
+           Persona! Bui/get/Expemes                           790 POKE VCE,40
+           Travel Expenses                                    800 FOR E=1 TO 10:NEXT E
+           Sporrs Leagues
+                                                              810 POKE VOLUME,15
+           • Baseball     a Soccer
+                                                              820 POKE VCE,0
+           • tusks Wait                                       830 RETURN
+
+  SORTS, SEARCHES ON ALL ITEMS
+
+   or Build Your Own
+  Custom Data Bases                                                                  Listing 2. Deadline program for the V1C-20.
+  wni, FHer only $49.88                                      10     REM    ****•****+**
+     Includes uxitnslvo manual whh turmlnt
+                                                             20     REM *[10          SPACES)*
+         PRICES INCLUDE SHIPPING
+                                                             30     REM    •    DEADLINE          *
+        CHECKS, MONEY ORDERS,                                40     REM    *{10       SPACES}*
+           VISA & MASTERCARD                                 50     IJEM   ************
+                                                             60     PRINT"{SHFT            CLR}(2 CRSR DNS}"
+                 215/793-2595                                70     PRINTTAB(6)"{CTRL                   9HCTRL       4|DEADLINE{CTRL   7)12   CRSR
+                      OR WRITE                                      DNs)"
+                                                             80 PRINTTABd ) "TWO PLAYERS WAIT"
+                Computer People                              90 PRTNTTABfi)"AS LONG AS THEY DARE"
+                                                             100 PRINTTABd ) "BEFORE PRESSING KEY."
+     P.O. Box 370 Chadds Fonl.PA                 19317
+                                                             110 PRINTTAB(1}"CLOSER YOU GET TO"
+     __ PA. ra»ldonti           : 0%   ■ >i- . ux
+                                                              120    PRINTTABd ) "THE DEADLINE, THE"
+                                                              130    PRINTTABd ) "MORE POINTS YOU GET."
+                                                              110    PRINT"13 CRSR DNs)";TAB(6)"{CTRL 9){CTRL                           3 > 111T ANY
+                                                                     KEY"
+                                                              150    PRINTTAI3(4)"{CTRL 91F0R FIRST ROUND(CTRL                          7}"
+                                                              160    GET A$:IF A$="" GOTO 160
+       SUBSCRIPTION                                           170    PLAYER=1
+         PROBLEM?                                             180    FOR N=1 TO             2
+                                                              190 PRINT"{SHFT CLR}{2 CRSR DNs}"
+                                                              200 PRINTTAB(1)"ENTER NAME OF"
+
+       MOVING?
+                                                              210    PRINTTABI1)"PLAYER #";N
+                                                              220    INPUT          PLAYER$(N)
+                                                              230    NEXT N
+                                                              240    PRINT"{SiJFT CLR}"
+Get help with your subscription                               250    PRINTTABd )"IT IS NOW"
+by    calling         our       new       toll      free      260    PRINTTABd )PLAYER$(PLAYER) ;'"S TURN."
+                                                              270    PRINT"(3 CRSR DNs}";TAB(6)"{CTRL 9){CTRL                           31HIT ANY
+number:
+                                                                     KEY"
+                                                              280    PRINTTAB(4)"{CTRL 9}F0R NEXT ROUND(CTRL                           7)"
+1-800-645-9559*                                               290    GET A$:IF A$="" GOTO 290
+                                                              300    PT=INT(RKD(1 1*500 ) +100
+                                                              310 POKE 36878,15
+between 9 a.m. and 5 p.m. EST,                                320    FOR       N"1    TO    PT
+Monday-Friday.                                                330    POKE       36876,255
+                                                              340    POKE       36876,0
+                                                              350    GET       A$
+If possible, please have your mailing label                   360    IF AS<>""             GOTO       470
+in front of you as well as your cancelled                     370    PRINTTAB(8)N
+
+check or credit card statement If you are                     380    NEXT       N
+                                                              390    GOSUB 740
+having problems with payment,                                                                               CRSR   DNs]"
+                                                              400    PRINT"(SHFT CLR}{2
+                                                              410    PRINTTABd ) "SORRY,         TIME{CRSR DN}"
+                                                                                                            SPORT.
+
+If moving, please give boih your old and                      120    PRINTTABI 1 )"HAS RUN OUT.YOU LOSE[CRSR DN)
+                                                              430    PRINTTABd )PT;" POINTS.(2 CRSR DNs}"
+new address.
+                                                              440    GA=-PT
+                                                              450    GOTO       570
+       New     York     Slate    residents     call
+                                                              460 GOTO 570
+                 1-H00- 733-9119.                             470 GOSUB 740
+
+
+122 / RUN Auguit t9W
+
+
+===== PRINTED PAGE 123 =====
+Listing 2 continued.                                                                                               I ■                   I1F1
+    480     PR1NT"{SHFT CLR}"                                                                                   II                        I ■
+    490     IF
+            DN}"
+                  INT(PT/2)>N THEN               PRINTTAB(1}"SORRY,         SPORT.{CRSR
+                                                                                                                 m
+                                                                                                              ^^ 1
+                                                                                                              ^
+                                                                                                                                          ■ 1 HH
+    500     PRINTTABl 1 )"YOU GOT UP TO{CRSR DN} "           k   1                      ^^^            i
+    510     PRINTTAB(1)N;" AND COULD(CRSR UN)"               L m                       ^k      ^
+   520 PRINTTAB(1)"HAVE GONE AS FAR ASfCRSR DNJ"           ■  \ 1
+   530 PHINTTAB{1 )PT;". YOU GET SOMKfCRSR DN)"            i  ■ m                                                                   ■
+   540 DF = PT-N                                    V ^T   i VI                                                                     i
+   550 GA=N-DF                                      ^^    m  VI                                                                     V
+   560 PRINTTADd )GA;"POINTS. (CRSR DN)"             ^^^ A   V 1                                                                    1
+   570 PP ( PLAYER } =PP{ PLAYER ) + GA                ^^ w^   1                                                                    '       —
+   580 IF PP(PLAYER)>499 GOTO 660                              A
+   590 I'RINTTAB( 1 )"YOUR SCORE :"; PP ( PLAYER )            m
+   600 PRINT"{3 CRSR DNs)";TAB(6)"(CTRL 9((CTRL 3U1IT ANY     I                                                        ^^ m
+       KEY"                                                   ■                                                        W ■ 1
+   610      PRINTTAB(4)"(CTRL 9JFOR                     NEXT   ROUND{CTRL    7)"                                 1     |J|
+   620     GET A$:IF A$=""                   GOTO 620                                                           I      ■■wV
+   630      IF    PLAYER=1            THEN    PLAYER=2:GOTO      240
+                                                                                                               1
+   640
+   650
+            PLAYER=1
+           GOTO       24 0                                                                                     t   "^^   w
+   660      PRINT"{SHFT CLR}(3                  CRSR DNs)"
+   670     GOSUB 810                                                                                   790     POKE     36876 ,0
+   680     PRINTTAB(2)PLAYEBS(PLAYER);"                        WINS!!!(CRSR DN)"                       800     RETURN
+   690      PRINTTAB(2)"WITH                  "JPP(PLAYER)J".(2 CRSR DNs}"                             810     POKE     36878 .15
+   700  PRINTTAB(4)"(CTRL 9)(CTRL                         GJPLAY AGAIN?(CTRL           7}"             820 FOR Lai TO 10
+   710 GET A5:IF A$="" GOTO 710                                                                        830 FOR M=18 0 TO 235                          STEP   2
+    720 IF A$="Y" THEN RUN                                                                             840 POKE 36876 rM
+   730 PRINT"{SHFT CLR}"                                                                               850 FOR N=1 TO 10
+   740 POKE 36878,15                                                                                   860 NEXT N
+    750 FOR L=130 TO 254                                                                               870 POKE 36876 .fl
+   .760 POKE 36876,L                                                                                   880     NEXT     L
+   770 NEXT L                                                                                          890     POKE     36871) ,0
+   780 POKE 36878,0                                                                                    900     RETURN
+
+
+
+
+Circle 310 on fiaader Service card.
+
+
+
+
+      Fiction, Fantasy, and Computer Adventure
+                                             For the Commodore 64
+         Rainbow Quest will take your child                                                     Rainbow Quest by Richard Rsmella. Pro
+                                                                                              grams udapicd for the CommnJure 64 by
+       on a space adventure of the future. The
+                                                                                              Guy Wright. Illustrated by Conl Porter.
+       planet Rainbow is a faraway land of                                                    Cassette KK74O1 ISBN 0-88006-069-7.
+       events for young readers to discover.                                                  Disk BK7405. ISBN 0-S8O06-O76-X.
+       Rainbow Quest is a book-and-software                                                   Wayne Green Books arc available ai your
+       adventure for the Commodore 64.                                                        local bookstore. Dealer inquiries iiivited.
+       Children read and play along as Molly                                                    To order Rainbow Quest, call uill-free for
+       and Sam meet strange creatures as they                                                 ::redit card orders, 1-SO0-25H-5471 (In New Hamp
+                                                                                              shire, call 924-WI.) Or mail your order with pay
+       make their way across the planer Rain
+                                                                                              ment or complcti' credit card information to:
+       bow. To reach their goal, they must                                                    Wayne Green Inc., Book Sales, Peterborough,
+       survive on their own and face the chal                                                 NH 03458. Include 52-00 per package for ship
+       lenges they meet. Readers will help                                                    ping and handling. Orders payable in U.S. dollars
+       Molly and Sam find their way through dark and                                          only.
+
+       confusing mazes, solve word and number puzzles,                          Color my child1! imagination! Sold me Rainbow Qu«t for the
+                                                                                Commodore 64 81 $24-97 per package. (Include S2.00 |n-r package (or
+       and conquer invaders in arcade-style games. Each
+                                                                                shipping and handling.)
+       obstacle they meet is a program, on the Rainbow                                  . Oihciic {BK74O1}            Disk (BK74O5)
+       Quest software, ready to load and run.                               |   □ Payment Enclosed           DMBMcrCard           dVISA               DAMEX
+          Rainbow Quest has 25 programs in all. liook                       I   Card*                           .                       Exp. date            „
+       and software are sold together in a protective stor
+       age binder with complete instructions. Each Rain
+                                                                                Addr
+       bow Quest package for the Commodore 64 is
+       $24.97.                                                                  City                                        . St ;»<•__      . Zip_
+                                                                                               .Wayne limn lV.ilu. FIcNtbwtHiril. NH VW>n
+
+                                                                                                                                  RUN August nm I 123

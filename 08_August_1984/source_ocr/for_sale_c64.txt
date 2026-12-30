@@ -1,0 +1,68 @@
+===== PRINTED PAGE 79 =====
+1    REM:{7       SPACES}GENERATES                       3   INCH       X    5    INCH
+                                              2    REM:(11         SPACEs}FOR               SALE       SIGN
+                                              3    REM:
+                                              4    REM:(5       SPACEs}A$           =       STRING         TO    BE       PRINTED
+                                              5    REM:15       SPACES)B$           =       BORDER         CHARACTER
+How to Use It                                 6    REM:(5       SPACEsJC?           =       CENTERED            TEXT       STRING
+                                              7    REM:15       SPACEs)G$           =       GRAPHICS COMMAND
+  Enter the For Sale program into the         8    REM:(5       SPACEslNS           =       NORMAL PRINT COMMAND
+computer from the Listing, omitting lines     9    REM:{5          SPACEs}X$        =       EXPANDED            PRINT          COMMAND
+1 through 17 if you wish. Type RUN.           10    REM:(4         SPACEslLI            =    CURRENT            LINE       #
+   The number of text lines and the           11    REM:(4         SPACEs}LL            =    MAX       LINE      LENGTH
+
+maximum number of characters for              12    REM:(4          SPACEslNL           =    §   OF        LINES
+                                              13    REM:(4          SPACES)SL           =    STRING          LENGTH
+each line will be shown at the top of the
+                                              14    REM
+screen. As you enter each line, a ques
+                                              15    REM
+tion mark will appear at the left side of     16    REM:(2          SPACES I****************************** ■
+the screen, indicating that the program       17    REM:
+is ready for a new line. Do not add           B0    X$=CHR$(14):G$=CHR$(8):N$=CHR$(15)
+spaces at Ihe beginning or end of the         90    B$=CUR$(191):NL=7:LL=25
+                                              100 PRINT"{SHFT CLRH5 SPACES I-FOR SALE-{CRSR DN}"
+line, as the program will consider them
+                                              110 PRINT" YOU HAVE ";NL;" LINES"
+part of the text and won't center the
+                                              120 PRINT" OF "jI.L-2;11 CHARACTERS.(CRSR DN}"
+lines properly.                               130        FOR    LI=1TONL
+  When you've entered the last line, the      140        INPUT ADS(LI)
+question mark will not appear, but the        150        IF LEN(AD$<LI))<=LL-2                         GOTO      190
+                                              160        POKE36878,15:POKE36876,200
+printer will begin making the sign. When
+                                              170        PRINT" LINE TOO LONG                      :       REDO"
+you are finished, typing RUN will not
+                                              180        POKE36878,0:GOTO140
+reprint the same sign, but will restart the
+                                              190        NEXT      LI
+program from the beginning. If you'd          200        REM    ***     DO THE OUTPUT *•*
+like multiple copies of the sign, add the     210        OPEN1,4
+following two lines to the program.           220        R$=B$:GOSUB2100:R$="                      ":GOSUB2100
+                                              230        GOSUB1000:FORLI=1TONL
+270 lNPUT'^SHFT CLEAR [ANOTHER                240        GOSUB2100:GOSUB14 00:GOSUB21 00
+   COPY":COI                                  250        NEXT      LI
+280 IFLEFT»COS,1) = ■■Y"GOTO220               260 GOSUB1000:GOSUB2100:RS=BS:GOSUB2100
+                                              290        CLOSE1:END
+  A response of "Y" or "YES" will             1000 REM *•*               DRAW   3       BLANK          LINES       ***
+cause the same sign to be repeated when           1010    R$ = "    ":FORQ=1TO3:GOSUB2100:NEXTQ:FlETURN
+lines 270 and 280 are added to the basic      1400        REM •** ASSEMBLE AN OUTPUT LINE ***
+program. If you use fan-fold paper, you       1410        SL=LEN(AD${LI))/2
+may have to reposition it before an           1420        CS = "":FORN = 1TOINT(((LL-1 1/2J-SL)
+                                                  1430    C$=CS+"        ":NEXTN:C$=C$+AD$(LI)
+swering the question in order to avoid
+                                                  1440    FORN=0TO(LL-SL)/2:C$=C$+"                              ":NEXTN
+printing over a perforation.
+                                                  1450    CS=LEFTS(C$,LL-11
+   Of course, the program may be used             1460    AS=N$+B$+X$+CI+N$+B$+G$:PRINT*1,A$
+for other things besides For Sale signs.          1470    RETURN
+Perhaps reward cards for classroom use            2100    A$=NS+B$
+or Keep Out signs for the children's              2110    FORQ=1TO(2T,L)-2:A$=A$+RS:NEXTQ
+                                                  2120    A$=A$+B$+G$:PRINT#1,A$
+bedroom doors would be good applica
+tions. You may not even have an appli             2130    RETURN
+
+cation for this program, but it's worth
+experimenting with, anyway, if you're                                   Listing of the For Sale program.
+interested in Basic programming.         D
+                                                                                                                                   RUN   1984 / 79

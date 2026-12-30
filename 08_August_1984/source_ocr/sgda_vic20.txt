@@ -1,0 +1,358 @@
+===== PRINTED PAGE 59 =====
+• Character code
+• Color location                                                      Listing 1. SGDA program for the VIC-20.
+• Color code
+                                                10    REM    *•••******:*:***
+  The numbers represent the cursor's
+                                                1 5   REM
+location and what was previously at             20    REM    SCREEN    GRAPHIC
+that location. The screen location is the       30    REM    DESIGNING       AID
+memory     location   where      you   would    40    REM
+Poke a number to have its character             45    REM    VIC-20    VERSION
+representation appear on the screen at          50    REM
+                                                55    REM    BY
+thai spot.
+                                                60    REM    CRAIG HOWARTH
+  The offset value is the number of
+                                                90    REM
+spaces from the beginning of the screen         95    REM    ♦•*•***•****•
+to the current location.                        96    REM    INITIALIZE
+  The character code is the number rep          97    REM VARIABLES
+resenting the character that was previ          98    REM    *************
+
+ously at the cursor's location.                 99 REM
+                                                100 IF       PEEK(44)=18       THEN    105
+  The color location is the memory lo
+                                                103    SS=7680:CS=38400:GOTO             107
+cation that holds the color value for that
+                                                105    SS=4096:CS=37886
+spot on the screen.                             107    CD=CS-SS
+  Finally, the color code is the color of       110    SC=36879:JY=37137:JK=37154
+that   location   before   the   cursor    ap   120    TL=SS+22:BL=SS+505:PO=SS+252:PC=PO+CD
+peared.                                         130    DIM JO(13)
+  The VIC-20 version will work with or          140    FOR    I=1TO13:READ         JO(I):NEXT
+                                                150    DATA    21,-23,-1,,22,-22,,,,,1,-21,23
+without memory expansion and will
+                                                155    SP$=CHR${19):FOR            1=1TO22:SPS=SPS+CHR$(32):NEXT:SP$=
+provide the proper memory locations
+                                                        SPS+CHR$(19)
+for both the screen location and the col        200    REM
+or location, depending on the amount            201 REM       ****
+of memory used.                                 202 REM       TITLES
+  You cause the numbers to change by            203 REM       ***+
+moving the cursor. Also, the locations          204 REM
+                                                205    PRINT    SPS
+are restored to their original state when
+                                                210 PRINT"(HOME}{3 SPACES)SCREEN GRAPHICS(3 SPACESHHOM
+the cursor leaves a spot.
+                                                     E}":FORT=1TO1000:NEXT
+  If you own a 1515, a 1525 or some             212 PRINT"(HOME}{4 SPACESJDESIGNING AID{4 SPACEs)(HOME)
+other printer with a suitable interface              ":FORT=1TO1000:NEXT
+(I use a Gemini       10X with a Cardco         215 PRINT"1HOME){2 SPACEsJBY CRAIG HOWARTH{3 SPACEs}(HO
+Card? +G interface), you may get a                      ME)":FORT=1TO1000:NEXT
+hardcopy printout of the information            220    PRINT" OIOMEJOUTPUT: (CTRL 9)S(CTRL                  01CREEN   (CTRL   9)
+on the screen.                                          PtCTRL 0}RINTER{i!OME) "
+                                                230 A$="":GETA$:IFA$=""THEN230
+  When you're asked by SGDA to
+                                                240    IF A$="p"       THEN    1000
+choose the mode of output, type P, sit
+                                                245    IF A$="S"       THEN    300
+back and relax. The computer will sup           250    GOTO    230
+ply information on each location, pro           300    REM
+vided il does not contain a space. The          301    REM    ***********
+
+printout will contain all the information       302    REM    OUTPUT    TO
+                                                303    REM    SCREEN
+given on the screen display, as well as
+                                                304    REM    ***********
+the color value of the screen back
+                                                305    REM
+ground and border.
+                                                310    CN=PEEK(PO):CO=PEEK(PC)AND15
+  If you do not own a printer, there's          320    POKE PC,2:POKE          PO,42
+no need for you to type in the section of       325    PRINT    SPS
+code devoted to the printer. So, elimi          330    PRINT    C!!R$(19) ;PO;CN; PC;CO;CiiR$< 1 9 )
+nate lines 1000 and on, as well as lines        340    POKE JK,127:JS=(PEEK{JY)AND28)                 OR    (PEEK(JY+15JAND12
+220-250.                                                8):POKE       JK,255
+                                                342    JS = AI3S(JS-100}/4-7
+  I find that by using the Screen Graph
+                                                345    TP=PO*JO(JS)
+ics Designing Aid, I am able to do in
+                                                350    IF TP<TL OR TP>BL OR JS=7               THEN   340
+half an hour what previously took me            360    POKE PC,CO:POKE PO,CN
+one or two hours. This program allows           370    PO=TP:PC=PC+JO(JS)
+me to create my design direclly on the          380    GOTO    310
+screen, .so I may visualize my ideas bct-       1000    REM
+                                                100)    REM    ************
+ler than if they were on graph paper.
+                                                1002    REM    OUTPUT     TO
+  Also,    SGDA    eliminates     having   to
+                                                1003    REM    PRINTER
+look through books at all the charts re         1004    REM    ************
+quired to do the same work. When the            1005    REM
+design is complete, the numbers re              1010    PRINTSPS
+quired to reproduce the design are pro          1020    OPEN4,4:CMD4
+vided instantly. Let the computer do the
+dull work, while you do the creating.      El
+
+                                                                                                               RUN Angnrt IBM /59
+
+
+===== PRINTED PAGE 60 =====
+Crrclo 173 on Header Service card
+
+
+
+
+                                                                                                                                                                                Bl
+                                                                                                                                                                                w
+                                                                                                                                                                                 11
+                                                                                                                                                                                                                            -1
+                                                                                                                                                                                                                            <
+                                                                                                                                                                                                                                           Ed
+                                                                                                                                                                                                                                              ffl
+                                                                                                                                                                                                                                                           03
+                                                                                                                                                                                                                                                           U
+                                                                                                                                                                                                                                                           cn
+                                                                                                                                                                                                                                                                           fi
+                                                                                                                                                                                ■ ■                                         J              U
+                                                                                                                                                                                Eh                                          Z                                  1
+                                                                                                                                                                                                                            H              ft                        u
+
+
+       The Toybox
+                                                                                                                                                                                                                            a              to                s
+                                                                                                                                                                                z                                               :-                         O 0
+                                                                                                                                                                                ■ ■                                         -1             T_
+                                                                                                                                                                                                                                                                     X
+                 For Two                                                    *                                                                                                   ^_
+
+
+
+
+                                                                                                                                                                                (N
+                                                                                                                                                                                                                            0
+                                                                                                                                                                                                                            d
+                                                                                                                                                                                                                                           T—
+
+
+
+                                                                                                                                                                                                                                           ■-^
+                                                                                                                                                                                                                                                           lj
+                                                                                                                                                                                                                                                           03 OS
+                         From                                               CD                                                                                                  n                                           3                 33           H rd
+                                                                            w                                                                                                                                                              E-*             CJ
+         nie MS"M Software Company
+                                                                                                                                                                                1—.
+
+
+                                                                                                                                                                                                                            A                              •~* z
+                                                                            U                                                                                                   (ft
+                                                                 *                                                                                                              03                                          J E- <                         cn H
+  TOYBOX is a versatile combina                                             z.                                                                                                  X                                           H        ■^ 15                           as
+                                                                 in         co                                                                 q                                u                                           E a 0                          01 Oi
+    tion ol easy to use toys and                                                        *                                                      O                                +                                           Ii
+                                                                 a                      *                                                      +                                                                            4        ■ -                   ..■        1
+   games for one or two players                                             M
+                                                                                                                                               O                                                                            Vj       0        U            OS
+                                                                 Cu         X                                                                  cu                         -w                                                J O               H            E-"
+   specially designed for young                                  CO                     *                                                      11                    m           11                                                  O <                   U O
+                                                                                                                                               u                                                                            z
+  Commodore 64 users. Emphas                                                                                                                                                                                                         56
+                                                                            03          *                                                                                                                                                                  ***
+                                                                                        *                                                      Oi                     1         Bi                                          d
+         izes cooperative play.                                                         *                                     a                                                                                             3 s                        tt
+                                                                                                                                                                                                                                                          OS               0
+                                                                 M
+                                                                            O           *                                  co (N 0                          w        [—         IB                                          i3       r-       >.    B E- i ■               rn
+                                                                 z          X                                                                  0                          -O                                                J   Ii CQ    " 1 0
+    The Drawing Toy                                                                     *
+                                                                                                                                                                                                                            .0 E-" ^^ Id Bi
+                                                                 o                                      n                  1        WO in                   ■ ■           » ^]-
+
+  Joystick or trackball draws color                              H          C3          *                                  10 m                +                     Ol O                                                      a. m Z tf Bi w
+                                                                 CO         i-i         *               j\
+                                                                                                                           o         il        co           M 1^ £h                                                         n 0 a ■■ D         EC
+  pictures, rill in, erase, and save too.                        05         *^          *                                  ii       >H         CO                                                                           jj k< u 0 O Ol
+
+  Pictures can be printed on Com                                 w          OS          *                                  Q                    11          p 1-                 II                                         J        ■• < 0
+                                                                            u           #                                  U        ■■
+                                                                                                                                               O                                                                                     -        C^ 0 Ed i-l s
+  modore 1525 (or compatible)                                                           *               «                                      cu                     1                                                              — UJ                  CO 03               II
+
+
+
+
+                                                                                                                                                                                                                                                    TO!
+                                                                                                                                                            a                                                                        tt]                   O
+  Graphics Printer.                                                         CQ                    *     > ft               f,       CO
+                                                                                                                                    CN         i-i                   - O                                                       E i—                        O O
+                                                            in        in       in                 *                        CN       f*l        fN           .. i                                                            1* O -   X    fa        »—
+
+    The Plotting Toy                                       Cd    <n         in u *                *     a                  in LO 0                          K             fe.   H     <—»                                         11 O    H
+  Shoots straight linos between the                        u     pj
+                                                                      u u o 4t                    *           *            m        II (N                                 IB ^~-      01                                         H "-* in pi
+                                                                 D     o     jt                         H                  ii       u II                    O        O          CTl                                          — H 03 eg Id tf>
+                                                                                                                                                                                                                            -.
+
+  two cursors, Cooperate to create                         PhI      a. t, cu jt                   *     J     *            co                  ,J     <—-   ,—       T          t—                      CO                E. m S O     U 41
+                                                                 CU    Bi    ■*■                        *C                 U        ■ •        CQ 0 O                                                   i3             (A D u 0 &H 0 <i En
+  designs...interchango with The                                                                        M *                ■■       O          ■ a    »—    fH a    «* 03                         *     J              cu            u x            •a     X CM Id
+                                                                                                        Eh *                                                                                                                         <c ^^                           W
+  Drawing Toy.                                             CO       CO    CO #                    *                        ^| CO ^"                   ^^        ■51 03                                  ~ *            CO                           -      •—•
+
+                                                                 CO 1M in CN *                    *     H *                <N (N \o                   O      II   1 X U                           ♦     H #                 ■                              =
+    The Games                                                                                           Z                  ©                                        U                                   Eh             E-
+                                                           ■H         *     *      *    *               M *                   in                                < 11                                                   z z                                 2-        w     ■
+
+
+  Match numbers, letters, and                                                                                              II        ii         II    E PS                            CU E E S s £                                                  O H z                      11
+                                                           E E      E E E
+                                                                      ■-■
+                                                                                         E     CJ    t-t 0 <: c co w Id Id Ed W                                                                                             i; — 03 X 03 Id (A
+  shapes to beat ihe clock. Match                             id id Id id u id :.. : 1 U IU (0 CQ E- Q     Q Ifl   03 03 03 03 03 Bi                                                                                             0.   a.    <c
+
+  words to beat the clock                  Two             03 os as    PS os 03 OS OS 03 PS
+                                                                                          o o O O O 0 lj-i                                                                                  O T— CM     ^" in                                 in           0               0
+  separate games                                           o o       in CO o o m ^o    CO o   CN  ^" in ui                                                                                  O O O O O O                     1—
+                                                                                                                                                                                                                                              .—
+                                                                                                                                                                                                                                                           C~J
+                                                           1/1 IO r-    r- CO Ol Ol ai                                                                                                      (N cv O) O) fN fN                                 r.           CN
+    Toybox Tag
+  Tag with the two cursors —simple,
+  silly and fun.
+             An jt      AC including shipping
+             f>)4i73 and hondling
+    Toybox with Wico Track Ball S 70.95
+
+
+
+
+                                                            z
+
+                                                            z
+                                                                            CJ
+                                                            H
+                                                            w
+                                                            u               s                                                                                                                                                         0
+                                                            Q                                                                                                                                                                                                        a.
+                                                              X             !:!                   ait    ah                                                                                                                                                          c/
+                                                            W e-            Bi                    C                                                                                                                                                 *
+
+   FASTEST                                                  O 03             ■k              a*
+                                                                                                  W z                      If
+                                                                                                                                                                                                                                                    *                CN
+                                                            H               —                -
+                                                                                                  a o                        '                                                                                                        si            ♦                ^->
+
+
+  Disk Copy Program Available lor                                            ■ ■
+                                                                                                  o H                                                                                                                                    •a         ■Jfr             O *
+
+                                                                                                                                                                                                                                         I
+                                                                            01                    CJ                       :■:
+                                                                                                                                                                                                                                                    *                z
+      C64 Single Drive Systems.                                             o                        <                                         in
+                                                                                                                                                                                                                                                    ■It              M
+
+                                                            cc                                    03 o a                   _.
+                                                                                                                                               0
+                                                                                                                                                                                                                                                    *                z
+  Compact machine language                                                  p                        o p                   Q                   CN
+                                                                                                                                                              a*                                                                                    *                CI u
+                                                                 H          0                     t^    lj    o            c                                 <0                  Q                                                                  *                l-
+  program backs up complete disk',                               «c                     E H o                                                                c/                  CJ         u                                                                        c/
+
+  sector for sector, with only ttitee                       5]              03          z W   s 03                                                              1     • *■ +                 ■1                                                     *                Ci^ LO
+
+
+                                                                                                                                                                                                                                      i
+                                                                                                                           o;                  : •     an
+
+
+                                                                 tj         Id          o cfl OS o                •        Oi             *■
+                                                                                                                                                      03 03 "Z. 03 p 03                                                                                              Q
+  disk swaps. Audible signal alerts                         03              a           H    In                                     OS X              Bi     di U Di                   0 CU                                                         *                      r^
+
+                                                            u               OS          H In re o                                                                                                                                                   •                c/
+                                                                                                              8                     Cu Eh                     ■ <■                     an                                                                                  ■—
+  operator to switch disks.                                 to ffl          o           ri| O u o                                                     =     z        Z          Z     z     Id          Ol                                          *                CJ
+ 'will not hanale sorno copy profecnon schemes.             I/I c\          CQ          U    CO n o                        K Id ^ in                         T—                        O                01                                                           H a
+                                                                                        q J"                                                                                                                                                                         X H
+                                                                                                                                                                                       t- O
+                                                                                                                                                                                                                                                    *
+                                                                 r                                r
+                                                                                                        m                  cu                  Ol 0          Ol                                         Ol
+                        _|-      including shipping                                                                                                                                       Bi                                                               *         CU
+             $19 .VO and hondling
+                                                                            •a                                                 ji   c           II
+                                                                                                                                                                                                                                                    *
+                                                                                             •o
+                                                                                                                           0 Bi Z
+                                                                                                                           CJ                  u      ID     10                        ID   C           z         s                   ■S            *          ir.   Ct        tn
+                                                            «—
+                                                                                        K    r—         T—    ,—
+                                                                                                                                    C                 c_     T—      r—          1—                                                                 ■ft-                       w
+                                                                      E- K              K                                       03                                                                                c                                 *      a                   U
+      The
+                                                            p_                               «w               ^—>          _                          tar    ■h.
+
+
+                                                            H         Z                 Q£    W     ifl                    03 a O (A M                                                      c           E-                                          ft     icC
+                                                            03           u              '_ CE 03 03 03                     0.       C                  B Pj O3 ct ct 0                                       0    G                                 ft     Oi        E
+  Software Company                                          X    a
+                                                            u CJ 0.
+                                                                                        co
+                                                                                        E  o O CJ CJ
+                                                                                                        ...
+
+
+
+
+                                                                                                                           *4
+                                                                                                                                      4.
+
+
+                                                                                                                                     rx
+                                                                                                                                               c\
+                                                                                                                                                      u CJ U U O
+                                                                                                                                                                  3;                         +
+
+                                                                                                                                                                                                  «—
+                                                                                                                                                                                                             in   ••                                ft
+                                                                                                                                                                                                                                                    ft
+                                                                                                                                                                                                                                                           to        c^
+                                                                                                                                                                                                                                                                     a:
+   I'A LO      A Ll'ii.        CA I.I FO RNIA                          ii
+                                                                                                                                     Bi          11                                                J.                                               ft     CO              CN
+                                                            f- H E- E4   Eh  H E-1  -
+                                                                                      K    Z     £<
+                                                                                                    fn E- H                                                                                       03 03                                             ♦      CN        cn        1—
+
+
+              pncxic Oaers (MC/VISA)                        z Z Z      z Z z   Z z E- Oi W CJ 12 z        Z                                                                    CU O z             O>                                                ft                     *-*
+                                                                 ^>   H      fc—   H    f-   H    i-.
+                                                                                                              M       II       II                            M H M (*       II    E"                                                                *      ft              *
+
+    800-227-2400 Ext. 950                             §
+                                                      =
+                                                            03 03 OS
+                                                            o. Bi Bi         Bi Bi
+                                                                                   OS   ct
+                                                                                             03 cc 03 03 a. Z O fe.
+                                                                                        CU Bi Bi   Bi cu Bi o ft. H 0. a Bi Cu Oj Bi Bi
+                                                                                                                                                             OS 03 03 PS 0 03 U. Q
+                                                                                                                                                                                                             O cu                                    E E
+                                                                                                                                                                                                                                                    t£                         ft]
+
+    800-772-2666 Ext. 950                             c     o O O O O o O O O o o o r-i in 0                                                                 0       0           0 O in O O O Ol                                                           a         PS        S
+                   (wiihm California)                 8     "   If  CO Ol O t—  ■>)■ tf IT in                                                                                      O O      f\ p" 01
+                                                                                                                                                                                                                                                    O a 0
+            Crdei5 Urld liiTCHfTWllKTi Will© tO       =0 °       o    o     o o o                                                                                                  !N CN IN    Pv 01
+
+      3790 El Camino Real. Suite 2003.
+                                                      ■5
+              Palo Alto, CA 93306
+
+
+B0 / RUN August 1984
