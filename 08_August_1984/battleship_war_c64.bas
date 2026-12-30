@@ -148,62 +148,6 @@ REM ===== PRINTED PAGE 44 =====
 5200    DATA    07,68,71,72,75,76,79,        ,,,     ,83,84,65                  6240    FOR 1=1           TO    3:X[I)=39:X(1+3)-0:NEXT:REM{2            SPACEs}RE
 5210    SL$="":FQRI=43TO47:SLS=SL$+CHR$(I):NEXT:REM[2 SPAC                              SET       TARGET        POSITIONS
 
-REM ===== PRINTED PAGE 42 =====
-                                                                                                    120 SCRAM = 0:CHSET = 4:COSUB 10000
-                                                                                                    170 FOR D = 1 TO 1000:NEXT
-                                                                                                    190 GETAS:1FA$ = " " GOTO 150
-   3010 Arnold Hd.
-42 / RUN August 1084
-
-REM ===== PRINTED PAGE 43 =====
-1                                                             1
-                    3   Copy              0NLYS19 95
-                        2 Copy             ONLY 119.9 5                                                                                                                                         di a Hart Ptasic Bqj.
-                               6831 West 157th Street                                                Tinley Park, Illinois 60477                                                (312) 429-1915
-
-REM ===== PRINTED PAGE 44 =====
-                                                                                5220    FORI=iTO6;READPTtI)JMEXT;REH{2                    SPACEsJPOINT VALUES
-                                                                                5230    DATA           150,40,25,75,20,15
-301 0   IFT>36ANDT<40THENTG=3:GOTO305 0                                         5240    GOSUB           B0ii0:REK{2   SPACEs}READ,       POKE   CUSTOM   CHARACTE
-302 0                                                                                   R        SET
-3030    TFT=22THENTG=4                                                          5250    GOTO 6000
-3040    IFT=34THENTG=1                                                          5997    +
-3050 TPT=TPT*-PT(TG) :PRINT"lCRSR UP} " ; SLS ; TPT j" { 5 SPACES               5996    *{3        SPACES(BEGIN       GAME
-3497    *                                                                       6000 X=RND{-TI):PRINT "{SSIFT CLR]{COHD 4](CTRL 9]{3 SPA
-3498    *{3    SPACES^EXPLOSION                                                      CEs}- BATTLESHIP WAR - BY KEITH MEADE{4 SPACES}n
-3499    *                                                                       6^10 PRINT "(3 SPACEsJYOU ARE IN COMMAND OF A BATTLESHI
-3500 POKEWV,SAW:IFEX=62THEKPOKEWV,TKI                                                P."
-3510    FORI = C-2TGC + 2:POKEI,BL:NE>;T:POKEC,42                               6020 PRINT "(2 SPACES}YOU HAVE 3 MINUTES TO DESTROY AS
-3520    FORI=C-SWT0C+£WSTEPSW:FORI2=-1TOl:A=I+I2:IFPEEK(A)                           MANY"
-3 530   POKEFQ,20-10*12:NEXTl2,I:POKEWVr.
-3540    FQRI=C-SWTOC+SWSTEPSW:FORI2=-1T01:A=I+I2:IFPEEK(A)                      6040    PRINT
-3550    NEXT12,I:POKEC,BL:RETURN                                                      SPACEs}SMALL PLANE = 75"
-4998    +{3                                                                           SPACES}- 20"
-4999    *                                                                       6070 PRINT " LARGE SUB = 25{7 SPACEs)LARGE PLANE = 15{2
-5000 PRINT "{SHFT CLR}[2 CRSR DNs}INITIALIZING       "                                CRSR DNs}"
-5010 POKE 53280,11 :POXE 53281,1:REM[2 SPACEslSET SCREEN                        6080 PRINT "(CRSR DN}{5 SPACES)CURSOR KEYS FIRE THE CAN
-5015    REM(2       SPACES}SET       SOUND   VOICE   #1                         6090 PRINT "{CRSR DN){3 SPACEs)SPACE BAR RELEASES A DEP
-5020    POKE    54296,15:REM{2          SPACES)VOLUME                                TH CHARGE. {3 CRSR DNs)1'
-5030    POKE    54277,0:REH{2          SPACES}ATTACK-DECAY                      6100 FOR X=1 TO 40:NEXT
-5040 POKE 54278,240:REM{2 SPACES}SUSTAIN RELEASE                                6110 PRINT "(CRSR UP>{6 SPACEsJPRESS ANY KEY TO BEGIN P
-5050 POKE 54272,100:REM{2 SPACEs}LO FREQ.                                            LAY"
-5060 FQ=54273:REW(2 SPACEsJHI FREQ. REGISTER                                    6120 FOR X=1 TO 40:NEXT
-5070    WV=54276:REM{2          EPACEs}WAVE       FORM    REGISTER              6130 PRINT "(CRSR UP} {6 SPACEsHCTRL 9}PRESS ANY KEY TO
-5080 NOI-129:SAW=33:TRI=17:REM{2 SPACEslWAVE FORM VALUE                               BEGIN PLAY"
-5090    HOM=32727:D=33266:REM{2                SPACES]SCREEN     LOCATIONS      6150 PRINT "ISHFT CLR}"
-5100    TLIK=10800:REM{2 SPACEs}TIHE LIMIT (JIFFIES)                            61G0    SCRAM=0:CHSET=2:REM{2                 SPACES)SCREEN      RAM,    CHAR   SET
-5110    BL=32:SW=40:HEM(2 SPACEs}VALUE TO POKE BLANK,                    SCRE           LOCATION           VALUES
-5115    REM{2       SPACEs)SET       RANDOM VALUE FUNCTIONS                     6175    REM{2           SPACEs}DRAW    GAME    DISPLAY
-5120    DEF    FN    A(R) = INT{RND(R)* 3 + 1 )                                 6180    POKE           53281,5:PRINT "£SHFT CLRJ{10             CRSR DNs}":POKE
-5130    DEF FN       B(R)=INT{RND{R)*9+15}                                              53281,1:REM{2             SPACES}CLEAR,     SET    COLOR   RAM
-5140    DEF    FN    C(R)=INT(RND(R)*6+3)                                       6190    FORl=55296TO55695:POKEIr11:NEXT:REM{2                       SPACEs]CHANG
-5150    DEF    FN    D< R) = INT{RND(R)*2 + 1 )                                         E SOME COLOR RAM
-5170    ST$="":FORI=1TO11:READA:                              (A):HEXT:REM{2            EM[2           SPACEB]WATER    LINE
-5160    DATA    32,66,69,70,73,74,77P78,81 ,a2, 32                                      CEsJSHIP           TOP
-519 0                                :READA:                      :NEXT:REM[2   6220    PRINT SPC(13);SB$:REM{2 SPACEsJSHIP BOTTEM
-5200    DATA    07,68,71,72,75,76,79,        ,,,     ,83,84,65                  6240    FOR 1=1           TO    3:X[I)=39:X(1+3)-0:NEXT:REM{2            SPACEs}RE
-5210    SL$="":FQRI=43TO47:SLS=SL$+CHR$(I):NEXT:REM[2 SPAC                              SET       TARGET        POSITIONS
-
 REM ===== PRINTED PAGE 45 =====
                                                                    8170 DATA 40,861,160,170,170,170,80,40,7,2,5,170,169,170
     6997    *                                                              ,10,2,1439
@@ -246,4 +190,3 @@ REM ===== PRINTED PAGE 45 =====
      8150 DATA 0,48,49,255,255,49,48,0,3,6,12,255,255,6,3,1,       10100 POKE 56576,7:REM{2 EPACEsJVIDEO BLOCK
              1 245                                                 10110 POKE 53272,20:REM{2 SPACEsJSCREEN RAM, CHAR SET
      8160 DATA 1,3,7,255,255,0,0,528,0,0,0,42,170,170,0,0,10       10120 POKE 648,4:REM{2 SPACEs}BASIC'S SCREEN LOCATION
-
