@@ -1,14 +1,10 @@
 REM RUN August 1984 - slide loader c64
-REM Lines collected from the magazine's multi-column listing and sorted by BASIC line number.
-REM OCR draft: verify characters and wrapped lines against source_ocr/ and the magazine scan.
+REM Reassembled from the magazine's two-column listing in BASIC line-number order.
+REM OCR transcription; inspect source_ocr/ and the scan for uncertain characters or missing wrapped text.
 
-2 OS      O?    O';-'   PLRVER                              moves first; it sets up the game board
 5 REM   LOADS                MACHINE                    CODE             FOR             SLIDE                   GAME.
-21 f!    DATA       5 ,             208 , 5 , 1 69 , ' , 141 , 200 , 112
 60 DATA    0       ,       1 11       ,       240          ,       56          ,       ' 6         ,       2       ,       169          ,       2
 70 DATA    170             ,       202        ,       254          ,       218             ,       112             ,       169          ,       0       ,       24
-98 / RUN August 11184
-112 , 201   240             ,       189             ,       204          ,
 120 DATA       11 2            ,    205           ,    220             ,       11;             ,       208             ,       3            254             ,       216
 130 DATA       11 2            ,    254           ,    202             ,       11:             ,       136             ,       20f          ,       221             ,    112
 140 DATA       16          ,       189        ,       169          ,       5       ,       205             ,       218             ,    112             ,       208

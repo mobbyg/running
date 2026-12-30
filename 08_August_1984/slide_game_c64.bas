@@ -1,48 +1,14 @@
 REM RUN August 1984 - slide game c64
-REM Lines collected from the magazine's multi-column listing and sorted by BASIC line number.
-REM OCR draft: verify characters and wrapped lines against source_ocr/ and the magazine scan.
+REM Reassembled from the magazine's two-column listing in BASIC line-number order.
+REM OCR transcription; inspect source_ocr/ and the scan for uncertain characters or missing wrapped text.
 
-0 , 157 , 11 , 113 , 169 , 224 , 157 , 20
-1 1       ,
-12 Months                     Overseas       —   $30 U.S.                    Please send me:
-56 ,       2M .                             :       1 .                              1 .           170
-113 ,         169              ,           32               ,            157       , 20                                ,    113                 ,            76          , 228                                   H";STOP
-174 , 254  , 112  , 189 , 236 , 112 , 157 , 11                                                                                                                                                                       8200 PRINT"lSiiFT CLRJHOW LOAD AND RUN THE                                                                   SECOND                PROGRA
-230 GOTO150                                                          710 RETURN
-240 AQ=1:GOSUB720                                                    720 REM INSERT TOKEN        INTO CURRENT COPY OF GAME   AND ALSO
-260 POKELZ^lSYSRTlIFPEEKICZ) =1 THENPRINT"YOU WIN ! { 6 SPA                    SCREEN.
-270 IFPEEK(CZ+1)=1THEHPRINT"I WINI{14 SPACEs}":S4-S4+1:              740      REH BQ IN RANGE 1-5 FOR COLUMN, 6-10 FOR ROW.
-280 IFCC<4THEN350                                                    760      CQ=BQ-1:IFBQ>5THEN870
-290 SYS25008                                                         770      GOSUB980;IFQQ=0THEN840
-300 BQ=PEEK( 28940 >: IFBQ^0TltENBQ=1                            780      FORI=QQTO1STEP-1
-310 AQ=-1:GOSUB720                                               790 IQ=I-1
-320 POKELZ,0:SYSRT:IFPEEK(CZ+1 >=1THENPRINT"I WIN i { 5 EPA      600 EO=PEEK(A+5*IO+CQ):POKEA+5*I+COJEQ
-330 IFPEEK(CZ)=1THENPRINT"YOU WIN!{9 SPACES}"tT4=T4+1:G          820 POKELC+D2+D2*I+BQ*2,VQ
-340 GOTO150                                                      840 POKEA+CQ,NO
-350 CC=CC + 1:BQ=INT{RND(XX>*10 + 1 )                            850 POKELC+D2+BQ*2,TQ
-360 GOTO310                                                      860 GOT097^
-370 REH      INITIALIZE                                          870 CQ=BQ-6:RQ=5*CQ:GOSUB1030
-380 S=1024;DN=40:REM FOR 40-COLUMN SCREEN USE DN=40              e&0 IFQQ-0THEN950
-400 MR=8:HC=13                                                   890    FORI-QQTO1STEP-1
 410 DATA     206             ,          250
-410 POKE29958rWG                                                 900 10=1-1
-420 LC=S+DN*MR+MC:D2=2*DN                                        910 EQ=PEEK(A+RQ+IQ):POKEA+RQ+I,EQ
 430 DATA        76         ,'             64       ,f       97              ,            '73 , 255 t 112 » 157 r 0                                                                                                                    950 DATA 73           ,       254       ,       141       ,       255       ,       112       ,       206       ,       254       ,       112
-430 VB=93;HB=6 4 :XX=91 :TH=114:BH=1 1 3 : LH=107 : RH=11 5          920 VQ=PEEK(LC+D2+D2*CQ+I*2)
 440 DATA     11 1                                                                     ,      170 , 170 , 170 t 1^0 , 170                                                                                                           960 DATA 96           ,       170       ,       170       ,       170       ,       170       ,       170       ,       170       ,       170
-440 FRINTCHR$( 142)                                              930      POKELC+D2+D2*CO+I*2+2,VQ
 450 DATA     170             ,          170 ' ,                      170                   , 170 , 170 , 170 , 170 , 170
-450 UL=112:UR=110:BL=109:BR=125                                  g40      NEXTI
-460 □ATA     170             ,          170 ,                        170                   , 170 , 170 , 170 , 170 , 170
-460 WH=81:BK=86                                                  950      POKEA+RQ.NQ
 470 DATA     174             ,          254              ,           1 T2                  ,  3 88 , 226 , 112 , 202 , 189
-470 A=28416:CS=2887 2:PZ-28874:LZ=28897                          960 POKELC+D2+D2*CQ+2rTQ
-490 ,          0       ,
-490 DATA1,2f3,4,5,A,B,C,D,E                                      97 0 RETURN
 500 DATA     206             ,          0       ,        113                     ,         16           ,       243                  ,               96       ,           170                  ,           170                    1000     DATA0r25,50,75,100,325,150,175,200
-500 FORI=1TO10:READV?fI):NEXT                                    980 QQ=4
 510 DATA        172             ,          254              ,           112                   ,        190              ,       236                         ,    112                     ,        189                     ,    1     1010     DATA49,50,51,52,53,1,2,3,4,5
-510 FORI=0TO24:POKEA+I,0:NEXTI                                   990 FORI=0TO3
 520 DATA        113
 520 RETURN                                                       1000 IFPEEKt A+5*I + CQ)=0THENQQ=I:1=4
 530 DATA        170              ,         170              ,           170                   ,        170              , 170 , 170 , 170 , 170                                                                                      8010 READK
@@ -50,35 +16,19 @@ REM OCR draft: verify characters and wrapped lines against source_ocr/ and the m
 540 DATA     170              ,         170              ,           170                   ,        170
 540 PRINT"{SHFT      CLR}":SYS25344                              1020 RETURN
 550 DATA     169
-550 FORI-1T05                                                    1030 OQ-4
 560 DATA     169              ,         255                                                , 255 , 112 , 76                                                                       ,        212                     ,       97     8100 FORI-28896TO28906
-560 POKELC+2+I,4B+I                                              1040 FORI=0TO3
 570 DATA     169              >                 t        56              ,            237               ,       29           ,               113              ,           141                  ,           29                     8110 READK
-570 POKELC+D2*IfI                                                1050      IFPEEK(A+RQ+I)=0THENQQ=I:I=4
 580 DATA     113  , 173 , 255 , 112 , 73 , 254 , 141  , 255                                                                                                                                                                       8120 POKEIrK
-580 FORJ=0TO5                                                    1060      NEXTI
 590 DATA     112 t 238 , 254 . 112 , 174 , 254 , 112 , 169                                                                                                                                                                        8130 NEXTI
-590 P0KELC+D2*I+1+2*J,VB                                         1070      RETURN
 600 DATA                                                                                                                                                                                                                          81 40 FORI-=28930TO28939
-600 PQKELC+2*I+D2*J+DN,HB                                        1080 PRINT"GAME5: YOU ";T4;"{3 SPACEs}ME ";S4
-610 NEXTJ:NEXTI                                                  1090 PRINT"WANT ANOTHER GAME?"
 620 DATA        97  , 32 , 1 44 , 97 , 32 , 208 , 96 , 173                                                                                                                                                                           8160 PQKEI,K
-620 F0RI=1T04:F0RJ=lTO4                                          1100 GETA$
 630 DATA        254  , 112 , HI   , 225 , 112 r 32 , 0 , 96                                                                                                                                                                          8170 NEXTI
 630 DATA    189              ,         200              i           lit                   ,        240              ,       3                   ,       76           ,           212              ,               98                                            Listing 2. Slide program for the C-64.
-630 POKELC+DN+1+2*I+D2*J,XX                                      1110 IFAS="HTMEK1100
 640 DATA        174 , 29 , 113 , 189   , 200 , 112 , 240 , 17                                                                                                                                                                        81 80 POKE2B89 5,0:POKE28896 , 5
-640 NEXTJ                                                        1 1 20
 650 DATA
-650 POKELC+DN+1+2*1,TH                                           1130 PRINT"THANK YQU":STOP
 660 DATA
-660 POKELC+11*DN+1+2*I,BH                                        1200 PRINT"{SHFT CLR} (17 SPACES }SLIDElf
-670 POKELC+DN+1+D2*I,LH                                          1210 PRINT"{12 SPACEsjBY ROBERT ROSSA"
-680 POKELC+DN+11+D2*I,RH                                         1220 PRINT"[7 SPACES}ARKANSAS STATE UNIVERSITY"
 690 DATA        173              ,         254              ,           112                   r        201              ,       1                   ,       240              ,           71           ,               205
-690 NEXTI                                                        1230 PRINT:PRINT:PRINT"{4 SPACEs}GET FIVE TOKENS         IN A R
 700 DATA    30          ,             113           ,           240                  ,            97 .              32              ,               192              ,           97           ,           169                     10 POKE51,0:POK£52,96:POKE55,0:POKE56,96:GOSUB1200
-700 POKELC+1+DN,UL:POKELC+DN+11,UR:POKELC+11+DN+1,BL:PO               OK TO WIN"
 705 PRINT"{HOME}{COMD 7}":PRINTTAB(25);"YOUR TOKEN        {SHF   1250 RETURN
 710 DATA    0 ,              174                ,       254                     ,         112              ,        232                         ,       56           ,           253              ,               20              20     INPUT"WIIAT LEVEL- 2 ,4, 6, OR 8" ;WG:WG= INT( WG )
 720 DATA    11 3             ,         201 , 224 , 240                                                              r       224                         ,    174                     ,        254                     ,    112    30     IF   WG<2THENWG=2
@@ -102,4 +52,3 @@ REM OCR draft: verify characters and wrapped lines against source_ocr/ and the m
 910 DATA       20              ,'113' ,                      16 , 16                                      ,       174                      t           254              ,           112                  ,           254             220     IF(A$>="A"ANDA$<=ME")THENBQ=ASC(A$}-59:GOTO2 40                                                                                     (^^
 969 REM   TO CHANGE GAME COLOR                                       CHANGE                14       IN       LINE          970          TO    D
 970 DATA 169              ,14       ,       162       ,       251       ,       157       ,       255       ,       215       ,       157
-1912 A Avenue Road, Suite 1                                                                              Enclosed _

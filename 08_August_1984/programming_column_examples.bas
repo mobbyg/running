@@ -1,78 +1,38 @@
 REM RUN August 1984 - programming column examples
-REM Lines collected from the magazine's multi-column listing and sorted by BASIC line number.
-REM OCR draft: verify characters and wrapped lines against source_ocr/ and the magazine scan.
+REM Reassembled from the magazine's two-column listing in BASIC line-number order.
+REM OCR transcription; inspect source_ocr/ and the scan for uncertain characters or missing wrapped text.
 
-1 ,          44
-1 , 136
-1 4,
-1 ■! ,   20, 28, 26, 353
-1 -800-645-9559 *
-2 6(10   DATA    319,     221,       644,    817,    821,    934,    922,    416,        975,
 6 or 96, you will find it hard to resist just one
-10 I'RINT-HIT ANY KEY TO CONTINUE"
-16 8S DATA       49fi,    675,       B20,    952,    -1
-19 57,       72,       34,     73,    85,        35
 20 WAIT    197.64: WATT 197,64,64
-20 30    data    that,amung,these,are,life,liberty,and,the,pur                                      Prico     I » Informouan Kil                        Systems,- inc.
-21 10   DATA              16, 73, 33, B18, 150,                                 409,       400,     50,       154 ,       205,
-27 .10
-29 3 B   DATA ARE,MORE,DISPOSED,TO,SUFFER,WHILE,EVILS,AHE.S
 30 POKE 198,0
-31 , 10, 3B, 140, 297
-34 40      DATA   NEIGHBOR ING, PROVINCE.ESTABi, I EH INC. THEiii: IN , AN,
-54 80      DATA LAWS,AND,ALTERING,FUNDAMENTLLY,THE,FORMS,OF,0
-71 a for x - 1 to wi,
-84 629, 278, 219, 106, 368
-98 °'o OF SOFTWARE CAN BE ULTRACOPY'ED                           2450
-106 , 353 , 105, 106, G0                                                                                                              (Electronic Spreodsheet Planning Calculator) The
-108 / RUN August LBS4
-110 ,
-110 /RUN Al.K.«t
-112 / KUN AiiKusl
-215 30   DATA    210,     343,       417,    845,    951,    124,    209,    49,     617,       8
-216 ,      2, 10, 7, 994                                                                                                        ownership including car insurance, payments,
-271 B    :                                                                                                                         PRINTERS
 370 RETURN
-459 370 ,        653,           466
-549 ,        32! , 29, 66, 33
-616 , 63 219, 7, 52
 678 PRINT
 680 INPUT "CODE VALUE|9 SPACES}";CV
-720 :(3 SPACE9|IF C(X) ^ CV THEN CJ(X)«LI                                                                                , 29
-750 :
 768 READ A:IF A<> -I THEN PRINT"READ ERROR":END
 783 PRINT "WORKING                                   "
 790 FOR X ■ 1 TO 518
-808 :|3 spaces I read A
 810 NEXT X
 820 RETURN
 840 FOR    X       =        1       TO 763
-850 :{3 SPACEs}READ fttCJlZl»"-"
 890 FOR X = 1 TO 618
 910 NEXT X
 920 RETURN
 930 PRINT "WORKING                                   "
 940 FOR X = 1 TO SIB
-950 :(3    SPACEMREAD                        C(X1
 968 NEXT X
 978 RETURN
 990 READ       A
 998 FOR X ^ 1 TO 763
 1019 NEXT          X
 1020 RETURN
-1058 ;(3 SPACEslRF-AD CIX)
 1060 NEXT X
 1078 RETURN
-1080 :
-1110 :[3       SPACEslREAD DCSIXI
 1120 NEXT X
 1130 FOR X = 1323 TO 2906
-1140 :(3 Si'ACEaJUCJIX) . "-"
 1150 NEXT X
 1160 RETURN
 1180 FOR       X: 1 TO 1322
 1180 REM[7             aCACEl}BGAI.E CODE                               PAPER ONE
-1190 :
 1218 DATA 13Z,                           16,    111,     95, 84,          341, 975,       14,    40,    64,    2
 1228 DATA              !39,              213,    63,     90,       1 128,    8,   15,    3,    126,    2B1B,
 1230 DATA 75B,                       4B5,    604)        230,    43G,     664,      582,    158,    251,
@@ -81,7 +41,6 @@ REM OCR draft: verify characters and wrapped lines against source_ocr/ and the m
 1250 DATA          385,              139,    IH'J,       17,    33,     08,   ^00,    193,    US,     1,       1770     DATA             994,       65,     147,       818,        24,     3,    8,        12,    47,        43,     59,
 1260 DATA          416,              918,    263,        23,    500,     538,    356,      117,    136,    2   1780     DATA             78,       154,     994,       122,        13B,        190,        16,    77,        49,     102,
 1280 DATA          71,              194,    38,    1701,        B9,     76,   II,    83,    1629,    48,
-1298 DATS 961,                       44,    16,        401,       39,     BB,    61,        384,        12,     21,       24
 1310 DATA              IB,       64,    463,        474,        131,    160,        79,       73,     440,        95,
 1320 DATA 581,                       34,    69,        12a,       367,     469,        17,       B1,     12,        183,
 1330 DATA 62, 116, 97, 103, B62, 78, 60, 1317, 471,                                                                   548
@@ -90,7 +49,6 @@ REM OCR draft: verify characters and wrapped lines against source_ocr/ and the m
 1350 DATA                 219,       812,     2168,          17B0,        99,     35,       18,     21,       136,        87
 1368 DATA 28,                       170,    88,        4,    38,     14,       112,        18,     147,       436,        19
 1378 DATA 37,                       122,    113,        0,    140,        B,     120,       385,        42,     56,       46
-1388 DATft                196,       301,        13,    408,        688,       93,     86,        116,       530,     H2,
 1390 DATA                 134,       92,    63,        246,        486,    GB2,        7,     219,       1S4,        368,
 1408 DATA 121,                       195,        14,    326,        148,       234,        18,     55,       131,     234
 1410 DATA              824,       5,    81,     623,       48,        961,     19,       26,     33,       10,      110
@@ -117,22 +75,13 @@ REM OCR draft: verify characters and wrapped lines against source_ocr/ and the m
 1640 DATA 219_ 37,                   113, 140, Bit], 13B, 549, IS, 44 . 267,
 1650 DATA              71, 87, 96, 202, 35,                           18,     2,    41,        17,    84,        221,
 1660 DATA              214, 11, 69, 7G», -1
-1670 :
-1680 :
-1690 :
-1718 :
-1720 :
 1738 DATA              115,       73,     24,       818,        37,    52,     49,       17,     31,       62,      657
 1748 DATA                 107,       79,     84,       56,     238,       18,     26,       822,        5,     195,        30
-1758 UATA 210,                       36,     9,    46,        316,       543,     1ZZ,        1(6, 95,              53,        5
-1780 REM17                 SPACEs)BEALE              CODE        ---     I'APER         TWO
-1820 DATS                 120       106, 2, 616, 61, 420, B22, 29, 125 , 14,
 1850 DATA              34,      20,          59,       520,         557,      107, 612,          219,        37 .      66,                 of course, it's from                 y
 1870 DATA 115  71, 29, 85, 63,                                              43,    131,       29,     138,          47,      7j
 1880 DATA 1 18   51 , 44, 63, 195, 12, 236, 112, 3, 49, 79
 1890 DATA 210    515, 125, 360, 133, 143, 101, 15, 284, 5
 1900 DATA 344    26, 822, 136, 115, 48, 73, 34, 204 , 316,
-1910 I] ATA 150, 44, 52, 16, 40, 37, 157, 81B, 37, 121 , 1                                                                                     challenging game. Proceed carefully across the
 1920 DATA 12,                      131,             62,     IIS,         102,    818,        49,    53,       135 ,138,
 1930 DATA              63,      10,          106,        8!B,         138,    8,    113,        20,    32,          33,     37
 1940 DATA              50,     37, 49, 47,                       64,    6,    7,    71 ,      33,     1,     *l .      47,                                                                         Disk 33.50
@@ -140,7 +89,6 @@ REM OCR draft: verify characters and wrapped lines against source_ocr/ and the m
 1970 DATA              61 ,     612,             320,       302,       G76,       287,     2.    44,       13,       K,       5              compatibility comparisons. Plus, ours will give you
 1980 DATA             566,            246,        53,       37,       52,    83,    47,       320,     16,          33,     81
 1990 DATA                     15, 35, 106,                          159,     113,       31,     102,       406 ,       229,                 Cassette 14.50                                         Disk 19.50
-2000 101, 018, 13S, 301, 316, 353, 320, 219, 37, 5
 2000 DATA  20, 7, 24, IB, 12, U1H, 37, 67, 110, 62 ,                                                                   13,
 2010 DATA 48, 107, 50, 822, 7, 2, 113, 73, 16, 125, 11,                                                                                         (Car Analysts Reporting System) Let us help you
 2011 data thesk,truths,to,be,self,evident,that,all,men,
@@ -162,16 +110,12 @@ REM OCR draft: verify characters and wrapped lines against source_ocr/ and the m
 2190 DATA             32, 204, 612, Bia,                               81,    95,       405,     41,       1,0')       136,
 2210 DATA             193, 13B, 204, 51,                               63,    240,       549,        122,     fl       10,
 2220 DATA             208,            -1                                                                                                                              □ DiA                 G Cassecse
-2230 Amaunr pnctoied
-2260 KEM(7 £
 2260 DATA 317,                 8, 92, 73, 112, B9, 67, 318, 28, 96, 107                                                                                                  Phon# Humbe< (
-2270 Sim*       'ifi
 2290 DATA                11B, 9B, 114, 246, 348, 116, 74, 88, 12   65,
 2300 DATA             216, 85, 33, 66, 15, 108, 68, 77, 43, 2 , 122
 2310 DATA             15,       44,         11,        46,       B9,    18,       136,     68,       317,     28,         90,
 2320 DATA 198,           176,      310,       319,    81,    99,    2G4,       380,       56,       37,
 2340 DATA 326,              78,      96,    214,       218,    311,       43, 89,          51,    90,    7
-2350 UATA 84, 65, 26, 41, 246, 84, 270, 91), 116, 32, 59
 2430 DATA 107,              98,      123,    111,       214,    136, 7,          33,       45,    40,    1
 2440 DATA 227,              314,      198,       203, 247,          116,    19,       8,    212,       230
 2460 DATA 70, 83, 96, 27, 33, 44, 50, 61, 24, 112, 136,

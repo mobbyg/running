@@ -1,9 +1,8 @@
 REM RUN August 1984 - for sale c64
-REM Lines collected from the magazine's multi-column listing and sorted by BASIC line number.
-REM OCR draft: verify characters and wrapped lines against source_ocr/ and the magazine scan.
+REM Reassembled from the magazine's two-column listing in BASIC line-number order.
+REM OCR transcription; inspect source_ocr/ and the scan for uncertain characters or missing wrapped text.
 
 1 REM:{7       SPACES}GENERATES                       3   INCH       X    5    INCH
-1 through 17 if you wish. Type RUN.           10    REM:(4         SPACEslLI            =    CURRENT            LINE       #
 2 REM:(11         SPACEs}FOR               SALE       SIGN
 3 REM:
 4 REM:(5       SPACEs}A$           =       STRING         TO    BE       PRINTED
@@ -15,15 +14,5 @@ REM OCR draft: verify characters and wrapped lines against source_ocr/ and the m
 100 PRINT"{SHFT CLRH5 SPACES I-FOR SALE-{CRSR DN}"
 110 PRINT" YOU HAVE ";NL;" LINES"
 120 PRINT" OF "jI.L-2;11 CHARACTERS.(CRSR DN}"
-160 POKE36878,15:POKE36876,200
 170 PRINT" LINE TOO LONG                      :       REDO"
-180 POKE36878,0:GOTO140
 190 NEXT      LI
-230 GOSUB1000:FORLI=1TONL
-270 lNPUT'^SHFT CLEAR [ANOTHER                240        GOSUB2100:GOSUB14 00:GOSUB21 00
-280 IFLEFT»COS,1) = ■■Y"GOTO220               260 GOSUB1000:GOSUB2100:RS=BS:GOSUB2100
-290 CLOSE1:END
-1430 C$=CS+"        ":NEXTN:C$=C$+AD$(LI)
-1440 FORN=0TO(LL-SL)/2:C$=C$+"                              ":NEXTN
-1450 CS=LEFTS(C$,LL-11
-2120 A$=A$+B$+G$:PRINT#1,A$

@@ -1,30 +1,13 @@
 REM RUN August 1984 - sprite aid loader c64
-REM Lines collected from the magazine's multi-column listing and sorted by BASIC line number.
-REM OCR draft: verify characters and wrapped lines against source_ocr/ and the magazine scan.
+REM Reassembled from the magazine's two-column listing in BASIC line-number order.
+REM OCR transcription; inspect source_ocr/ and the scan for uncertain characters or missing wrapped text.
 
-5 HEM    SPRITE AID LOADER                                                              much cuter than
 6 REM    M J CLIFFORD
 7 REM    2323   W   BANCROFT                                                            the one that rolls
 8 REM TOLEDO OH            43607
-10 POKE52,156:POKE56,156:CLR
 20 PRINT"{SHFT CLR){5 CRSR DNS}(11                CRSR   RTs}{CTRL   9}   ON
-27 0 POKE780,251:POKE781,191:POKE78 2,157                                         gram, you should load it by entering:
-30 AD=40080
-35 FORL=1TO19
-40 FORX=0TO15:READB:C=C+B:POKEAD+X,B:NEXT
-50 READK:IFC<>KTHENPRINT"ERROR                  IN DATA IN LINE";1000+L:          direction
-60 C=0:AD=AD+16:NEXTL                                                          over sprite
-66 / RUN August 1084
 100 PRINT"SPRITE AID PACKAGE IS LOADED"                                        x—x-coordinate 0-511 (24-343 are visi
 110 PRINT"SAVING M.L. PROGRAM{CRSR DN)"                                        ble, others are all or partly off screen)
-200 F$="SPRITECD"
-210 POKE187,PEEK(71):POKE188,PEEK{72)
-220 FA=PEEK(187)+256*PEEK(188)
-230 POKE183,PEEK(FA)                                                             The program in Listing 1 Pokes the
-240 POKE187,PEEK(FA+1}:POKE188,PEEK(FA+2)                                      machine language      into memory and
-250 POKE251,144:POKE252,156                                                       then saves it in a program file on disk.
-260 POKE186,8:POKE185,1                                                             Whenever you wish to use this pro
-280 SYS65496
 300 PRINT"SPRITE AID PACKAGE IS SAVED AS "F$                                      LOAD"SPRITECD",8,1 (,1,1 for tape)
 310 PRINT"{CRSR DNJNEXT TIME JUST ENTER:1'                                        POKE 52.156:POKE 56,156:NEW
 320 PRINT"LOAD"CHR$(34)F$CHR$(34)",8,1 {2 CRSR                    DNs}"           Any program using these commands
