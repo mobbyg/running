@@ -1,0 +1,93 @@
+===== PRINTED PAGE 114 =====
+Commodore Clinic
+(from page 12)-
+
+insert a line to open a file to the printer,   to it with a secondary address of seven                Similarly,   machine         language   pro
+such as:                                       (i.e., OPEN 4,4,7).                                  grams or Poked data that you had in
+10 OPEN 4,4
+                                                 If you have an IEEE-488 bus Com                    safe memory locations, such as from
+                                               modore printer, you need lo open two                 $C00O-CFFF hexadecimal, will still be
+Finally, add a close statement, such as
+                                               files to the printer, one to secondary ad            there unchanged after a reset. Don't
+990 CLOSE 4 just before the end of
+                                               dress seven and the other not. For ex                bother making a hardware NMI switch
+your program.
+                                               ample:                                               for the 64; it would simply duplicate the
+  After doing this, your program will
+                                                                                                    restore key already on your keyboard.
+print to [he printer instead of the screen.    100 OPEN 7,4,7
+                                               110 PRINT #7                                         (See last month's Magic column, trick
+If you want it to appear temporarily on
+                                               120 OPEN 4,4                                         #$8C, for Louis Sander's clarification
+the screen, just change the .second 4 in
+                                                                                                    of trick #$33.)
+the Open statement to 3, and you'll be         Don't forget to dose both files when
+using the screen again. Some books tell        you arc done with them.
+you to use the CMD command instead               If you have a non-Commodore printer,
+of the above, but there arc many prob          you'll need an interface able to convert
+lems with that approach, and I do not          the   Commodore           character         codes
+recommend it for anything but making           (PETSCII)        into   those    used   by    the             I want to read Dutu statements
+program listings.                              printer (usually ASCII).                             randomly, so questions can he asked in
+                                                                                                    u different order.
+
+                                                                                                                                   Raymond Allen
+                                                         How can 1 know the machine                                                   Corlez, FL
+                                               language to program my own games on
+           There must be some way lo
+                                               the 64?                                                       Reading       Data    statements   in
+program the VIC with two or three lines
+                                                                                Joseph Bober        random order is difficult, but selecting
+to use all die function keys, rather than
+                                                                                Brooklyn, NY        questions randomly is quite simple. Just
+having to use two or three lines for
+                                                                                                    read all the questions into a string array,
+eiicli key.
+                                                         Keep reading RUN, join a user's            and then randomly select which array
+                          Denny Jakoubck                                                            clement to use next. For example:
+                                               group and take a class. But don't forget
+                                Garner, IA
+                                               Basic; many fine games have been writ                l00FORI = 0TO9
+                                               ten in it.                                           110: READASI)
+           Here's a three-iincr for you:
+                                                                                                    120 NEXT
+100 GET AS:1FAS = "" THEN 100                                                                       130 DATA 0.1.2.3,4.5,6,7.8,9
+110 ON ASC(AS) - 132 GOSUH 200,300,400,                  Kegarding       Magic     trick    #$33.   M0FORI-0TO9
+   500,600,700,8O0,(XW                                                                              ISO: ? A$(KND(0>*10)
+                                               Whenever I take my 64's reset line low,
+120 GOTO 100                                                                                        l«l NEXT
+                                               I get a complete reset, right down to to
+If you press Fl, the program will branch       tally clearing user memory! Should I                    Line 150 randomly selects one data
+to line 200. If you press F2, it will go to    continue to develop a hardware NMI                   item from the ten in the array read by
+line 300 and so on. Each section should        switch, or is my machine ill?                        lines 100-120. By adding lines to mark
+end with something like 290 RETURN                                                                  questions after they arc answered cor
+                                                                               Thomas Snyder
+to bring the program back to watch the                                                              rectly, you can      prevent     duplications.
+                                                                         Martins Creek, PA
+function keys again.                                                                                You may also want to make the array
+  One nice aspect of this method is that                                                            two-dimensional, to hold the answers
+keys other than F1-F8 will simply fall                                                              along with the questions.
+                                                            It's most unlikely that your ma
+through to line 120, thus effectively be
+                                               chine is ill. While I agree that your ma
+ing ignored.
+                                               chine's memory will appear cleared                                      Other
+
+                                               after a reset, it isn't actually. Though
+                                               Basic programs you had in memory Wl"
+                                               no longer list, they will still be in mem                       How would one transfer text
+           Ls there any way to get some        ory. The trick is that you'll have to re             created on a Radio Shack Model 100 to
+thing printed with both upper- and low         store the pointers that tell Basic where             a 64?   Specifically,    what connections,
+ercase letters?                                your program is.                                     modems and word processing programs
+                            Mike Manning         Doing so is beyond the scope of this               should be used? Thank you.
+                          Sauk Village, 1L     column, but is fully described in chapter                                              Gilbert Gall
+                                               8 of my book The PET Persona! Com                                                    Nashville, TN
+           Yes, but the method depends         puter Guide, from O.slwrne/McGraw-
+on the device in question. To shift to         Hill. {Just remember your pointers are                        First, you'll need Commodore's
+Text mode (lower- and uppercase) on            three locations after those of the PET,              1011-A      RS-232      interface     (or   an
+the screen, press the Commodore key            and your text area is at $0800, not                  equivalent). You'll also need to swap
+while holding down the shift key. To           S0400.) You'll also need a machine lan               RS-232 fines 2 and 3 inside the interface
+output text to a Commodore serial bus          guage     monitor,      available   from     most    or add a null modem adapter to do the
+printer, such as the 1525, open your file      dealers and user groups.                             same thing. Then conned the Tandy
+
+
+114 I RUN August 1084

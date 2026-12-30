@@ -125,3 +125,12 @@ REM ===== PRINTED PAGE 108 =====
             19                                                                                                                        57,       72,       34,     73,    85,        35
             84                                                                                                                  629, 278, 219, 106, 368
 108 / RUN August LBS4
+
+REM ===== PRINTED PAGE 109 =====
+
+REM ===== PRINTED PAGE 110 =====
+
+REM ===== PRINTED PAGE 111 =====
+
+REM ===== PRINTED PAGE 112 =====
+

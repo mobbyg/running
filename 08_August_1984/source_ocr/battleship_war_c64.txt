@@ -1,413 +1,3 @@
-===== PRINTED PAGE 38 =====
-tially four VIC banks. Normally, the
-                                                                                         VIC chip is accessing the first bank. It
-                                                                                         sees the memory from addresses 0 to
-                                                                                         16384. A look at a memory map reveals
-                                                                                         that this is a busy area. The only large
-                                                                                         chunk of free memory is within the
-                                                                                         space used by Basic, but unless you real
-                                                                                         ly know what's going on, only use Basic
-                                                                                         memory for a Basic program.
-                                                                                           So, the major memory management
-                                                                                         problem is this: There is not sufficient
-                                                                                         available space to allow use of the 64's
-                                                                                         special graphics features. In the first
-                                                                                         VIC video bank, the bulk of unused
-                                                                                         memory is reserved by the Basic system
-                                                                                         for Basic programs. As it turns out,
-                                                                                         both Basic and the VIC chip are willing
-                                                                                         10 compromise. The Basic space can be
-                                                                                         trimmed on either end. The VIC chip
-                                                                                         can look at any of the four 16K video-
-                                                                                         bank locations.
-                                                                                           The simplest solution would seem to
-                                                                                         be moving back the beginning of Basic's
-                        Listing of Battleship War program for the C-64.                  program area. Basic programs normally
-                                                                                         start at address 2048. The following se
-  10 POKE55,0:POKE56,128:CLR:Rt:M{2 SPACESJMOVE                           TOP OF   MEM
-                                                                                         quence would free up 4K byies.
-         ORY       DOWN   TO   32768
-  20 GOTO5000                                                                            COKE 6144,0:POKE 44,24:NEW
-         *
-  97
-         *(5       SPACEslMAIN     GAME      LOOP
-                                                                                           Basic requires that the first byte in its
-  98
-  99     ♦                                                                               program area be zero, so zero is the first
-  100 TI$="000000"                                                                       Poke. The second Poke sets back the
-  1 10GETIN$:IFIN$=""GOTO1 50                                                            beginning-of-Basic   pointer.   The   New
-  120 1FIN$=")CRSR DN)"THENGOSUB2200                                                     command causes the program area to
-  130 IFIN$="{CRSK RT)"THENGOSUB2400
-                                                                                         be straightened out within its new
-  140 IFIN$=" "THENDC=1
-                                                                                         boundaries.
-  150 R=FNE{.):ONRGOSUB1000,1100,1200,1300,1400 ,1500,1000
-      ,1300:iFDCTHENCOSUB2000                                                              I've seen this method successfully
-  160 IFTKTLIMGUT01 1 0                                                                  used many times, but there's an obvious
-  170        GOTO7000                                                                    drawback. A program can't reserve mem
-  997        *                                                                           ory for itself; there musi be a separate
-  998        *{4    SPACEslSMALL       SUB
-  999        +
-
-  1000           P0KEH0M+X(1)+SW*Y(1),BL:X(1 )=X(1}+FND(.) :IFX(1)<SW
-                 GOTO1020                                                                           RUN It Right
-  101 0          X(1 )=1 :Y(1 )=t'NB( . t:lFY(1 )=Y(2)ORY(1 ) =Y ( 3 (GOTO1010
-  1020           POKEHOM+Xd)+SW*Y(1),34:RETURN
-                                                                                                     Commodore 64
-
-
-
-38 / RUN Augmt 1084
-
-
-===== PRINTED PAGE 39 =====
-)RS232 Adapter                                       Circle 179 on Reader Service card
-
-            for VIC-20 and
-            Commodore 64                                        QUALITY COMPUTER PRODUCTS
-                                                                                 FOR APPLE AND COMMODORE
-                                                                Jameco's 10th Anniversary 1984 Catalog is Now Available
-
-                                                                                                       ±±
-  Tne JE232CM allows connection of
-                                                                JE520 Series
-  standnrd FJS232 pifnlets, modems.
-
-
-                                                                      VOICE SYNTHESIZER
-  etc   lo your C-G4     A 4-rjolo switch
-  allows the invcr&on of Iho -1 control
-  linos Coniplutinn5lallatiori--inrtoDer-
-  alion instructions included                                        FOR APPLE AND COMMODORE
-  - liuga mio User Port ■ Piovnins Slan-
-                                                                Add speech capability to your Apple II, II+, lie',
-  daifl HS232 signal lewis -Lsos 6                                                                                                                                        RS232 Type
-  signals (Transmit, RoCOftv, Clear lo                          Commodore 64 or VIC-20 computer with J AMECO's                                                                  st.it
-  Sum], ffoouesi to Send, Datn Tormina!
-  Ready. Dala SetReatlyl
-                                                                JE520 Series Voice Synthesizer. Speech — the most
-                                                                effective means of communication available to man                                          CDBffiP-10-f
-  JE232CM        $39.95
-                                                                — is now immediately available for your computer.
-     For VIC-20 and
- .   Commodore 64                                               Applications
-                                                                ■ Education              • Entertainment            ■ Instrumentation {New!
-                                                                ■Games          ■ Telecommunications                  ■ Handicap Aids
-     GAME PADDLES                                               JE520 Features
-                                                                ■ More than 250 basic words, pre
-                                                                  fixes and suffixes, which allow
-                                                                  the formation of well over 500
-                                                                  total words.                                                                                     'Centronics Type
-                                                                • Allows music graphics and
-                                                                  speech simultaneously.                                                                   y-ft.i it "i m
-                                                                ■ Programs in BASIC and/or                                                                   ',    ■/ ■   ':
-
-                                                                  assembler.                                                                               CENJiWSI
-
-                                                                ■ Very understandable &
-                                                                  realistic male voice.
-                                                                ■ Built-in amplifier, speaker, volume
-                                                                  control and audio jack.                                                                  IBM PC Parallel Printer
-                                                                ■ Plug-in user-ready with complete                                                             Adapter Type
-                                                                  documentation & sample software.                                                                 ICOSIS KM B CmBwti
-
- JSP Atari                                                                                                      r ,indlx>
-                                                                lalkmfl in minutes        It produces a very clear,
- Paddle                            $2.95                        "jilurfil male tojco     TMb ouistanairig   f
-                                                                quality Is produced using National Sonii-                       Case Sire
- CSP Commodore                                                  conductor's Digrtalker" snoech processor                        (■VLX3VWX1 Vh
-                                                                IC wilh A custom memory chips
- Paddles                           $4.95                                                                                                                  i!t* J Ujic in Mart
-                                                                                                                                                          ityle E. M^i
-
-   (Atari Paddles modified                                      JE520CM For Commodore                                                       S114.95        We SIMfc ovef 200 different cab!
-      for VIC20 & C-64)                                         JE520AP For Apple                                                           S149.95          If you don't see what you need
-                                                                                                                                                                        please ca
-
-
-
-
-                                              5Vi" Diskettes
-                                     5S 0 D     Single S i0«l Dminlo Den siry
-                                                                                                            DISKETTE ACCESSORIES                                  Protect Yourself...
-                                    OSDD "' Double SiOvi DoubU Derilrly                                                 DISK MINDER                                DATASHIELD
-                        ULTRA MAGNETICS
-                                                                                                                                                                  Surge Protector
-                        Part No.          Descrrption                Bo.cd            PtiCB
-                        UM5IJDI           SSDD witn Hub ling           10        S2J35
-                        UM52J01           DSDD ivith HuB Ring          10            X, ■>■
-
-                        SK (ESKEI)
-                        SKID              SSDD witM H up R InQ         10
-                        SK'AI             C1SD0 wtn Hull n.nq          ID
-                        All AtattM      arc wH-ieclorofl and hare hub rings            Dill*
-
-
-                        For. flpfiki II. II - and                               UK    , ■ I I
-                             Atari                                                   SSDD
-                             Commoooro 64,                                           SSDD
-                             IBM PC, PCjr                                            DSDD
-
-
-
-
-           lfl. Order-US. Fund* Only                Send S1 CO Postage for your                                                                           ■ Eh m maw s vollage sohes and EMI-
-  Culii Residents Add 6'i* Soloj Tai                FREE 1984 JAMECO CATALOG                                                                              RF1 noiso tjeloro it can damage your
- Shipping'- Add 5% plug SI.50 Ins.                  Pricei Subject lo Change                                                                              equipment or c juse data loss ■ 6 mo
- SvndS.ASE. tor MonlMf Soles Flyorl                 Will Cnll SorncoflAM lo 5PM                                                                           warranty - fonur dissipation |I(J[]
-                                                                                                                                                                                 000,000 waits
-
-
-
-
-                     J
-                                        71 "■ " " ■•■
-                                                                                                                                                          Model 100                      $69.95
- MasterCard                   ameco
-                                                                                                        ■ Atlractive, lunctional disk storage system      DATASHIELD"
-                                                                                                        ■ 50 (8") or 75 (5'<") disk storage capacity      Back-Up Power Source
-        1355 SHOREWAY ROAD                                                                              - Easy liling and retrieving ■ Protects disk      ALSO AVAILABLE Pi Ovid es UI)
-                                                                                                        from dust contamirialion - Molded from dur        minutes ol conilnunus 120VflC fiOH
-    BELMONT, CALIFORNIA 94002                                                                           able smokod plastic with front carrying han
-                                                                                                        dle ■ Slav 7"W x 6';H I 9VD - Wl. 2 lbs
- Phone Orders Welcome (415) 592-8097                                                                    Part Ho- Description                      Price
-8/84                     Telex No. 176043                                                               DM7S       Stores 75 (5V)           S19.95 ea.
- Dealer Inquiries invited.       For Tvchncal Inform a! ion, call [J 15) 535-3994                       DM50       Stores 50 IB")           S29.95 ea.    PC200                         S349.95
-
- "APPLE and APPLE We arc roqisicred trademarks oT APPLE Co
-"VrsiC,ilc \t.a ruuiilnrori ir.n ?■ -ni. ir ^ cfVisl Corn Inc
-
-
-===== PRINTED PAGE 40 =====
-set-up program or you must manually
- Listing continued.                                                          type in (he configuration sequence. As
-  1097                                                                       long   as   there   are   alternatives,   this
-  1098 *{3 SPACEsjMED SUB                                                    technique should be unacceptable.
-  1099 *                                                                       The beginning of the Basic program
-  1 100 A=HOM+X(2)+SW*Y(2):POKEA,BL:POKEA-1,BL:X(2)=> (2)+F                  area actually contains the first lines of
-        NA{.):1FX(2)<SWGOTO1120
-                                                                             the Basic program itself. It's certainly
-  1110     X(2)=2:Y(2)=FNB(.):IFY(2)=Y(1)ORY(2)=Y(3>G0TO5110
-  1 120   A=HOM+X(2)+SW*Y(2):POKEA,36:POKEA-1,35:RETURN
-                                                                             understandable thai we can't cut off
-  1 197    t                                                                 that chunk of memory without destroy
-  1 198    *{3   SPACEsJLARGE     SUB                                        ing our program. So what about the
-  1 199    *
-                                                                             other end of the Basic area?
-  1200    A=HOM+Xf3)+SW*Y(3):FORI=A-2TOA:POKEI,BL:NEXT
-                                                                               The very top of Basic memory is used
-  1210     X(3)=X( 3)+FNA( . ) :IFX(3)<SWGOTO1230
-                                                                             to store the values of variables (specif
-  1220     X(3)=3:Y<3)=FNB(.):IFY(3)=Y{1)ORY(3)=Y(2)GOTO1220
-                                                                             ically, string variables). Slealing from
-  1230    A=1IOMhX(3)+SW*Y(3):POKEA,39:POKEA-1,38:POKEA-2,37 :
-          RETURN
-                                                                             here is going to zap the variables, bul no
-  1297                                                                       tice that [he program itself will survive.
-  1298     *i3   SPACEs}SMALL     PLANE
-                                                                             POKE 55,0: POKE 56,I28:CLR
-  1299     *
-
-  1300                  4)+SW*Y(4) ,BL:X(4)=X( 4)-FNA( . ) :IFX(               The Poke commands set the top-of-
-          OTO1320                                                            Basic pointer down 8K bytes. The CLR
-  1310                              ) :IFY(4)=Y(5)ORY(4)=Y|6)GOTO1310        command forces Basic lo rebuild its
-  1320     POKEHOM«X(4)+SW*Y        4),22:RETUBN                             variable sysiem ai the new, lower loca
-  1397
-                                                                             tion. After execution of this command,
-  1398     •{3   SPACES)MED     PLANE
-                                                                             all string variables are null and all nu
-  1399     +
-                                                                             merics are equal to zero.
-  1400    A = HOM+X(5)+SW*Y(5):POKEA,BL:POKEA+1 ,BL:X(5)=X(5)-F
-                                                                                Clearly, the drawback lo this method
-          ND(.):IFX(5}>.GOTO1420
-  1410     X(5)=39:Y{5)=FNC<.):IFY(5)=Y(4)ORY(5)=Y(61G0TO1410                is manageable and, as you will see, I rec
-  1420     A=[tOM*X(5)+SW*YI5) : POKEA , 23 : POKEA+1 ,24:RETURN             ommend going with it. The secret is to
-  1497     *                                                                 reserve the memory before you declare
-  14 98    *(3   SPACEs}LARGE     PLANE                                      or use any variables. To be safe, devote
-  1499                                                                       the Brsl line of your programs lo the
-           *
-
-
-  1500     A=HOM*X(6}+SW*Y(6):FORI=ATOA+2:POKEI,BL:NEXT
-                                                                             function    of clearing     ihis   space,   if
-  1510     X(6)=X(6)-FNA(.):IFX(6)>.GOTO!530
-                                                                             needed.
-  1520     X(6)=38:Y(6)=FNC(.):IFY(C)=Y(4)ORY(6)=Y(5)GOTO1520
-  1530     A=I1OM+X(6)+SW*Y(6):POKEA,25:POKEA+1,26:POKEA+2,27:                  The Basic command sequence in the
-           RETURN                                                            last paragraph sets the lop limit of Basic
-  1997     *
-                                                                             at address 32768. Remember the VIC
-  1998     *{3    SPACES)DEPTH    CHARGE                                     video banks? Well, the third bank be
-  1999     *
-                                                                             gins at address 32768. Perfect!
-  2000     POKEFQ,38:POKEWV,TBI:PK% = PEEK{D) : IFPK%OBLANDPK%< >
-           63GOTO2030                                                        POKE 56576.5
-
-  2010     POKED,BL:D=D+SW:IFD>337 6 7GOTO2040
-                                                                               Believe it or not, this instructs [he
-  2020     PK%=PEEK(D):IFPK%=BLTHENPOKED,63:POKEWV,.:RETURN
-  2030     C=D:GOSUB3000                                                     VIC chip to take all data from the third
-  2040     D=33266:DC=.:POKEWV,.:RETURN                                      video bank. So, while you've lost 8K of
-  2197     *
-                                                                             Basic RAM (I've never written a pro
-  2198     *(3    SPACEs}LEFT     GUN                                        gram anywhere near 30K bytes long),
-  2199
-                                                                             you've gained free and clear memory
-  2200     POKEFQ,10:POKEWV,NOI:POKE33141 ,42:FORI = 1TO10:NEXT:
-                                                                             for use of custom graphics.
-           C=.:POKEWV, .
-  2210     FORI=33100TO32813STEP-41 :POKEI + 41 ,BL:PK%=PEEK(I):I
-           FPK%=BLTHENPOKEI,40;NEXT                                          You Can Hank on It
-  2220     IFPK%OBLTHENC=I: 1 = 32772 :NEXT                                    Uufortunaiely,      the actual structure
-  2230     IFCTHENGOSUB3000:RETURN
-                                                                             of the new video bank is complicated,
-  2240     POKE32813,BL:RETURN
-                                                                             but bear with me. You don't need to un
-  2397
-  2398     *(3    SPACEs)RIGIIT    GUN
-                                                                             derstand it at all if you're willing to
-  2399     *                                                                 abide by ihe rules and address bound
-  2400     POKEFQ,9:POKEWV,NOI:POKE33151,42:FORI=1TO10:NEXT:C                aries I'm presenting.
-           =.:POKEWV,.                                                         From address 32768 to 36863 is a 4K
-  2410     FORI=33112TO32839STEP-39:POKEI+39,BL:PK%=PEEKII):I                chunk that can be used normally in any
-           FPK% = BLT!IENPOKEI,41 :NEXT
-                                                                             way you see fit.
-  2420     IFPK%OBLTHENC= I: 1 = 32800: NEXT
-                                                                               Addresses 36864 lo 40959 are the VIC
-  2430     IFCT11ENGOSUB3000: RETURN
-  2440     POKE32639,BL:RETURN                                               chip's 4K "blind spot" in this video
-  2997     *                                                                 bank. The VIC ignores the RAM in this
-  2998     *{3    SPACEs}PLANE     OR    SUB   HIT                           range and, instead, sees the character
-  2999     *
-                                                                             set ROM, which contains the defini-
-   3000    T=PK%:EX=62+(T<28):GOSUB3500:TG=6:IFT=23ORT=2 4THEN               lions for the two standard Commodore
-           TG=5:GOTO3050
-                                                                             character sets. Peeks and Pokes in the
-                                                      (continued on p. 44)
-                                                                             Basic program will see the RAM. You
-
-40 / RUN August 1!IS4
-
-
-===== PRINTED PAGE 41 =====
-Circle 73 on Road or Sorvlce card.
-                                                                                                       Circle 2fli on Reader Somco cord
-
-
-
-
-         ATTENTION SMALL BUSINESS OWNERS
-
-                                      Introducing
-
-
-                            THE INVOICER
-                                                  By
-
-                                      MiccaSoft
-     Don't pay S200 or more for a comparable package. THE
-     INVOICER is designed for the small business that is on
-     its way up. It is for the business person who wants a
-     laster and easier way of Invoicing orders at a reasonable
-     cost. It is so easy to use that anyone can print an
-     invoice.
-
-
-     THE INVOICER uses preprinted invoices. It includes
-     features such as optional letterhead formatting, auto-
-     feeding, automatic tax calculation, automatic totaling
-     and summary totals.
-                                                                                                             The Visible Computer.
-     THE INVOICER is available for the Commodore. ATARI.
-     PC and PC Jr. The program requires 48K and a Disk                                                       The machine language
-     Drive,
-                                                                                                               teacher that gets
-                                           $39.95
-                                   Dealer Inquiries Welcome
-                                                                                                                 good grades.
-                             VISfl. MC, Clicck or Money Outer
-                             Please s»pcily typa of computer                                               Users and experts alike are giving The
-                                                                                                           Visible Computer straighi As for making
-                                          MiccaSoft
-                                          406 Windsor
-                                                                                                           machine language understandable.
-                                 New Braunlels, TX 78130                                                      InCtder magazine: "TVC is excellent™.
-                                          (512)629-4341                                                    Learning Computing: "Best Educational
-                                                                                                           Software of 1983." Peelings magazine: "AA
-                                                                                                           rating ... The explanations arc truly excel
-                                 Circle 192 on Reader Service card
-                                                                                                           lent, being that rare combination: correct
-                                                                                                           and intelligible." Basic Programmer, Rock-
-                                                                                                           ford, Illinois: "Wow!".
-                                                                                                              With The Visible Computers graphic
-                                                                                                           6502 simulator, thirty sample programs,
-                                                                                                           and 160 page tutorial-style manual, you'll
-                                                                                                           find that the only mystery about machine
-                                                                                                           language is why no one ever taught it (his
-                                                                                                           way before.
-
-                                                                                                          I- — — —                        — —      — *-■ — -l
- THE BANNER MACHINE                                 Screcndump    Print a copy of the
-
- Menu-driven program works like a
-                                                    C-64 screen simply by pressing just
-                                                    two keys This machine-language
-                                                                                                              The Visible Computer: 6502
- word processor. Great for busi
-                                                    program is compatible with most
- nesses, schools, or organizations.
-                                                    software     519.95
-                                                                                                            Send me The Visible Computer: 6502 for Com
- Produces large signs up to 13" tall
-                                                    Chessmatc 64        Analyze your own
-                                                                                                            modore 64 (requires disk drive). I've enclosed
- by any length Make Borders of
- widtns up to 'i". Eight sizes of let-              games, master games, book games,                        S39.95 plus S2.50 postage and handling.
- lers from W to 8" riigh. Propor                    and    openings       Save,   print,     and
- tional spacing,         automatic center           watch your games in a unique                             I] Cheek or Money Order Q Visa □ Mastercard
- ing, right and left justification. Use             "chess movie " Memorize  any
- with Gemini 10 or 10X; Epson MX                    board position and recall It after
- with Graftrax. or tne HX or FX; Com                you hove played          through       varia
- modore 1525E or MPS 801, and the                   tions. Disk S29 9S
- Banana. Four extra fonts available                 CP/M Term    Download CP/M pro
- (S19.95 each}. Tape or disk 54995                  grams! Full-featured terminal pro
- Menu Driven Disk Operating System                  gram requires a Commodore CP/M
- Execute disk commands by reeding                   adaptor  Supports C-1600, Hess,                         City* I. He/Zip
- the menu and pressing just one                     1650 auto dial, BIS modems & RS-
- key   LOAD, SAVE, initialize disk,                 239 adaptor. Direct back-to-back
-                                                                                                            Cr<-i!U C.ird \n                          Exp
- validate, scratch, rename. COPY,                   computers (requires null modem
- auto    list, renumber,   search,                  cable) RS-535 modem with RS-S33
- replace, and more! Disk SI9.95                     adaptor allows transfer from other
-                                                    CP'M computes. Disk S39 95
- Flex File 3.1        By Michael Riley. Save
- up to    1500    typical records on a              Oidtr Toll Fmi iioo u,'i ■■<■--.;
- 1541 disk drive. Print information
- on labels or in report format Select
-                                                    Information 7U3 491-650?
-                                                    HOWS 1Q3H1 to 4 Dm Man Sal
-                                                                                                                                               Software
- records 9 ways
- keys.    Calculate
-                          Sort on up to 3
-                          report     columns.
-                                                    Cardinal Software                                                                          Masters"
-                                                                       13646 JelT Davis Hwy
- 15J14040!rj31 Disk $59.95                                             Woodbridec, VA 2? 191                                                   3330 Hillcroft, Suite BB
- CTRL-64      Permits      listing   of    C-64                        Catalogs Available,                                                     Houston, Texas 77057
- programs        on      non-Commodore                                 SppciTy tducfll'onal,
- printers.    Lists    control   symbols     in                        Game*'Simutfltlon*H                                                     (713) 266-5771
-
-                                                                                                                                           '                              I
- readable form. Disk S24.9S                                            Business/U(iliU«, or
-                                                                       CP/M Public Domain          .
-v.       Commodore Who requTrrecl uac              mark or Commodore Electronic) ltd               J
-
-
-                                                                                                                                                     RUN          19S4 /41
-
-
 ===== PRINTED PAGE 42 =====
 could use this 10 store data or machine             could have a value of 0-15. SCRAM =0            ship War thai could be used in any pro
 language in the RAM.                                means that screen memory resides in the         gram to relocate the video bank and
@@ -669,3 +259,63 @@ original comoosit-wis mto shed music                              mm) all prmlei
 5210    SL$="":FQRI=43TO47:SLS=SL$+CHR$(I):NEXT:REM[2 SPAC                              SET       TARGET        POSITIONS
 
         EsJSCORE       DISPLAY       LINE                                       62 50 GOTO 100                                                                    (iZZ
+
+
+===== PRINTED PAGE 45 =====
+Laling continued.
+                                                                   8170 DATA 40,861,160,170,170,170,80,40,7,2,5,170,169,170
+    6997    *                                                              ,10,2,1439
+    6998    *{4     SPACEsJGAME OVER                               8180 DATA 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    6999    *                                                      8190 DATA 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    7000 POKE 53281 ,7:REM{2 SPACES}CHANGE SCREEN COLOR            8200 DATA 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    7010 FOR 1=1 TO 2000:NEXT:REM{2 SPACEs}WAIT                    8210 DATA 0,12,12,255,255,0,0,0,0,0,0,0,255,127,63,0,97
+    7020 POKE 53281 ,1:REM{2 SPACES}RESTORE SCREEN COLOR
+    7030    PRINT"{SHFT     CLR)"                                  8220 DATA 0,224,224,224,255,255,254,0,0,0,0,0,170,170,4
+    7040 GOSUB 10100:REM(2 SPACEs)RESTORE VIDEO LOCATION                   2,10,1828
+    7050 POKE 53272,(PEEK(53272) AND 240)+5:REM(2 SPACEsJRE        8230 DATA 2,2,2,2,170,170,170,170,128,128,128,128,168,1
+            STORE     STANDARD   CHARACTER   SET                           70,170,168,1876
+     7060 PRINT "fSHFT CLR} {4 CRSR DNs)TIME'S UP!!11              8240 DATA 128,64,32,16,8,4,2,1,1,2,4,8,16,32,64,128,510
+     7070 IF TPT>HIGAME THEN HIGAME=TPT                            8250 DATA 0,146,84,56,214,56,84,146,112,249,193,241,121
+     7080   PRINT "{CRSR DNJYOUR SCORE =";TPT                              ,25,249,240,2216
+     7090   PRINT "(CRSR DNJHIGH SCORE =";HIGAME                   8260 DATA 225,243,131,131,131,131,243,225,227,243,51,51
+     7100   PRINT "tCRSR DNJANOTHER GAME? (¥ OR N)"                        ,51,51,243,227,2604
+     7110   GET IN$:IF IN$="Y" THEN TPT=0:GOTO 6000                8270 DATA 227,51,51,227,227,51,51,51,224,224,15,207,192
+     7120   IF IN$o"N" GOTO 7110                                           ,15,239,224,2276
+     7130 END                                                      8280 DATA 60,102,102,102,102,102,60,0,24,24,24,24,24,24
+     7997   *                                                              ,24,0,798
+     7998   *{4     SPACEs)POKE CUSTOM   CHAR      DATA            8290 DATA 124,6,6,12,48,96,126,0,124,6,6,28,6,6,124,0,7
+     7999   *                                                              18
+     8000 M=34816                                                  8300 DATA 102,102,102,127,6,6,6,0,126,96,96,124,6,6,124
+                                                                           ,0,1029
+     8010 FORLIN=8040TO83 50STEP10:TT=0:FORI=1TO16:READA:POKE
+            M,A:M=M+1 :TT=TT+A:NEXT                                8310 DATA 60,96,96,124,102,102,60,0,126,6,12,24,24,24,2
+     8020 READA:IFTT<>ATHENPRINTMERROR IN LINE" ; LIN : STOP               4,0,880
+     8030 NEXT:RETURN                                              8320 DATA 60,102,102,60,102,102,60,0,60,102,102,62,6,6,
+     3040 DATA 0,0,0,0,^,0,0,0,0,0,0,0,0,204,170,51,425                    60,0,986
+     8050 DATA 192,96,48,24,12,2,10,10,0,0,170,255,127,59,21       8330 DATA 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+             ,14,1040                                              8340 DATA 0,0,0,0,0,0,0,0,192,6,48,0,3,192,12,0,453
+     8060 DATA 10,10,170,255,255,187,85,238,0,0,0,0,0,128,16       8350 DATA 112,216,112,0,14,27,14,0,0,0,0,60,126,60,0,0,
+            0,160,1658                                                     741
+                                                                   9995    ♦
+     8070 DATA 10,10,10,10,10,255,255,204,160,160,170,255,25
+            5,187,85,238,2274                                      9996    *(2      SPACEs}MOVE     VIDEO BLOCK TO #3
+                                                                   9997    *(4      SPACEsJSET SCREEN RAM AND
+            DATA 204,255,170,255,25 5,18 7,85,238,138,138,138,13
+            8,138,255,255,204,3053                                 9998    *{4      SPACEs)CHAR SET LOCATIONS
+                                                                   9999    *
+     8090 DATA 138,138,138,138,138,255,255,204,204,255,170,2
+            55,255,187,85,238,3053                                 10000 IF SCRAM<0 OR SCRAMM5 THEN PRINT "{CTRL 9}     SCREE
+     8100 DATA 204,255,170,255,255,187,85,238,138,138,138,13                   N   RAM   LOCATION ERROR   ":STOP
+            8,138,255,255,204,3053                                 10010 IF CfiSET<0 OR CHSET>15 THEN CHSET= 4
+     8110 DATA 138,138,138,138,138,255,255,204,224,255,170,2       10020 POKE 56576,5:REM{2 SPACEsJVIDEO BLOCK LOCATION
+            55,255,187,85,238,3053                                 10030 POKE 53272,16*SCRAM+CHSET:REM{2 SPACEs}SCREEN RAM
+     8120 DATA 204,255,170,255,255,187,85,238,128,128,128,12                   ,CHAR     SET   LOCATION
+            8,128,193,197,197,2876                                 10040 POKE 648,128+4*SCRAM:REM{2 SPACEsJNOTIFY BASIC
+     8130 DATA 3,6,12,24,48,80,84,84,197,197,170,255,255,187       10050 RETURN
+            ,85,238,1 925                                          10097 *
+     8140 DATA 84,84,170,255,255,187,85,238,0,0,170,254,252,       10098 * RESTORE VIDEO TO NORMAL
+             184,80,224,2522                                       10099       •
+     8150 DATA 0,48,49,255,255,49,48,0,3,6,12,255,255,6,3,1,       10100 POKE 56576,7:REM{2 EPACEsJVIDEO BLOCK
+             1 245                                                 10110 POKE 53272,20:REM{2 SPACEsJSCREEN RAM, CHAR SET
+     8160 DATA 1,3,7,255,255,0,0,528,0,0,0,42,170,170,0,0,10       10120 POKE 648,4:REM{2 SPACEs}BASIC'S SCREEN LOCATION
+                                                                   10130 RETURN

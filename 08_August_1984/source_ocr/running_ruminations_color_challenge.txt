@@ -1,0 +1,169 @@
+===== PRINTED PAGE 6 =====
+RUNning Ruminations
+
+
+   Colors Challenge                                                    Cleverest-Use*of-GET-Statement Award
+                                                                            ForlbeVIC-20:
+
+       In April we challenged our readers to come up with a pro        1    POKE650,128:FORl'0TO15:FORJ=0TO7:POKE616,J:FORK*flTO7:
+   gram that would display all possible screen, border and text             POKE36879,11*16*8IORK
+                                                                       2 GETfl$iON-(Ai."")GOTO2B:PRIKT"COMMODORE";:NE)(TK,J,I
+   colors in six lines or less. The response was tremendous! Out
+   of the hundreds of people that sent in their solutions, we could         ForlheC«4:
+
+   only choose a few to publish in RUN. The choice was a diffi         1    PQKE650,12B:FO!(I"0TO15:POKE532B1 ,1 :FOKJ-BT0t 5: POKE646
+   cult one.                                                                ,J:FORK=0TO15:POKE5}280,K
+                                                                       2    GETA$;ON-(A$="")GOTO20;PFINT"COKMODORE";;NEXTK,J,I
+      Here are a few of the answers that we received, chosen not
+   because they were that much better than any of the others, but           By pressing the run/stop key and printing the variables,
+   because they displayed either creative programming tech             the actual values for a pleasing combination can be found.
+   niques or were good examples of the ways in which other peo         The program will wait until any key is pressed before dis
+   ple solved ihc problem. All of you gave correct solutions, but      playing the next combination. The Poke to 650 allows all
+   as you can see by some of these answers, computer programs,         keys to repeat automatically, so a key may be held down to
+   like cats, can be de-furred in a multitude of manners. (Of the      rapidly cycle through the colors.
+   hundreds of solutions we received, no two persons solved the
+                                                                                                                          Bob ReteDe
+   problem in the same way.)
+                                                                                                                         YpsUanti, MI
+       If your solution doesn't appear here, it isn't because you
+   were wrong—it's simply because we did not have enough
+                                                                       Machine-Language Award
+   .space to print them all. Perhaps, using some of the tricks these
+   |x:ople used, you can better meet the next RUN Challenge.
+                                                                       10    FORAD*491S2TC49202:READM:POKEAD,M::JEXT:PHINT"P!1ESS     B
+                                                               GW            ,C,E, OB X":SVS491S2
+                                                                       20 DATA32,228,25 5,240,251,201,69,288,3,238,12,208,201,6
+                                                  Technical Kditor        6,298,3,238,33,208,201
+                                                                       30 DATA 67,388, 23,162,250,254,255,215, 254, 2*19,216, 254,2
+                                                                          43,217,254,237,21B,202
+                                                                       40 DATA 208,241,238,134,2,24,114,210,201,88,206,206,96
+   (Note: In order to enter some of these program lines, some
+   commands must be abbreviated. We have printed the pro                    Type in this program and save it to disk or tape, as an er
+   grams exactly as you should type them, with the commands            ror in the Data statements could cause your computer to
+   already abbreviated for you. When listed, the lines will ap         lock up. To change a color combination, type in SYS
+   pear as if the words had been spelled out. For example, '?'         49152. Press B to change the background color, E to
+   will list as 'PRINT', 'P{SHFT 0}' will list as 'POKE',              change the border color and C to change the color of all the
+   'NjSHFT E}' will list as 'NEXT1, etc. For more informa-             characters on the screen. Press X to get out of the color-
+   lion on abbreviating commands, see Appendix D in your               change routine.
+   user's guide.)                                                                                                     Frederick Simon
+                                                                                                                      Alexandria, VA
+
+
+                                                                       Most-Confusing-Solution Award
+
+                                                                       1    ?"(SHFT   CLH)";X=53280:J=P{SHFT   E)(XI:GQEUB2:X=X+1:J = P
+   The Grand Winner! — TBS Colors                                           {SHFT   B)(X1:GOSUB2:X=646:J=PEEK(XI:GOSUB2:G0TO1
+                                                                       2    POKEX,J:XS-MIU$I"(SHFT 0)",-(X<>646).1|:PRINTXS"(CRSR
+   1   FORI.HTQ6:X*642.I-(1<>4)*52633:Y*(P[SHFT        El (X)-UMSHK
+                                                                             LFI";:TS-"":CETTS:IFTS^""THEN2
+       T Elli97l = I))AND15:PISHFT OU,Y: 11; :NtSHFT B))?1R(SHF        3 V;PEEK(7701-256-PEEKI 711 I-820:POKEB20,96:T.ASC(Ti):IF
+       T Ul                                                                 T.I 35TIIENRETURN
+                                                                       A    V=B28*V'-IT-136I:SYSV:J=<J-SGNIT-133.5)1AND1S:GOTO2
+       The function keys F1, F3 and F5 control this program,
+   modifying the text, border and screen colors (in that order).          Press Fl to change the border color and continue press
+   If you hold down the Fi key, all 16 colors of the text can be       ing this key to view all possible border colors. (To cycle
+   seen simultaneously, and if you hold down any other func            back to a previous color, press F3.) To move on to the
+   tion key, that function will auto-repeat. Three numbers,            Background mode, press the F5 key and once again use the
+   corresponding to the three colors that are currently being          Fl and F3 keys to view all possible colors.
+   used, appear continuously. If left alone for a few seconds,              After choosing a color, press the F5 key again to move
+   the text will seem to stop scrolling, but the flickering of the     on to the Text mode. A dot on the screen shows the current
+   bottom line will tell you that it really has not.                   color of the text. Choose the text color using the same two
+       Note: The optional line to stop the scrolling with the          function keys (Fl and F3). Press the F5 key after choosing a
+   space bar: 0 IF PEEK(197) = 60 THEN 0.                              text color, and you will return to the Border mode. You will
+                                              Emerson J. Perkins       remain in this color loop until you press the F7 key, which
+                                                 Weslminsler, CA                                                (continued on p. 134)
+
+
+(i / RUN August 1UH4
+
+===== PRINTED PAGE 134 =====
+RUNnlng Ruminations
+(from p. 6)
+
+  will then put you back into the Basic Command mode, end                          Getting fewer than six lines was not too hard. Anyone
+  ing the color program.                                                     out there ready to try for half a line?
+    This program violates most of the tenets of good pro                                                                              Don Wflkfns
+  gramming that I have adopted and come to appreciate over                                                                              Burke, VA
+  the years. It was created simply as an answer to the chal
+  lenge of being as short as possible.                                       The-Onty-Person-to-Use-DEFFN Award
+                                                   Michael Broussard
+                                                                             IK    DEFFNCIX)*PEEK(X|.1.!SMU'EEK(X)ANL>15> =
+                                                    Woodbridge, VA                 FT CLR] ]=BORDEH     2=SACKGND   3sTEXT
+                                                                             20 GETAJl It"A$<CllRJ( 49)ORA(>CHRJ(51 I Til EN 20
+                                                                             30    A=ASC(AJI-4B:IFAi3THENX
+
+                                                                             40     POKE64b,FNC|G46):c;OTO10
+  The Text-C ha meter-Code Award
+
+                0TOI5;PRlNT"(Si!FT CLHH3     CH5H DNs 1" : POKES3281 , S:          A simple way of exiting this routine can be accomplished
+                                                    "
+                                                                             by adding another iine to detect a Return.
+   2       PRINT"TEXT="L:NEXT:FORB=0TO15:POKE532a0,B:FORT=lTO999
+           :NEXT:WAIT653,1 ,1 -.NEXT                                                                                                   Chris Hcbert
+   3       RESTORE:NEXT:DATA!44,5,28,159,156,30,31,158,129,149,1
+           50,151 ,152,153,154,155
+                                                                                                                                     Sunnyvale, CA
+
+
+
+           This program displays all 16 text colors simultaneously for       The Hi-Res Award
+   comparison, and holding down one of the shift keys or
+                                                                             1     L-=553B4:Kr56333:POKE56576,14B:PoHE53265,59:POKE53272,
+   pressing the shift-lock key will freeze the display. The timing                 61:P0KEK,127;POKE1,51
+   loop for the border flash can be adjusted to suii the user.
+                                                                                   015;pQKEX+J,16-J.I:NEXT
+                                                          Roy B. Graff       3     K=0:FOKJ=0TO127;POKEY.J,PEEKIC.Ki:K=K*1:NEXT:NEXT:POK
+                                                                                   LI,55:POKEH,129
+                                                        Sheridan, WV
+                                                                                   This is a three-line Basic program thai uses the C-64's hi
+   The Why-DkJn'M-Think-of-This?/Bnite Force                                 res bitmapped Graphics mode to display the 256 color com
+
+   Award                                                                     binations in a 16 x 16 matrix.
+                                                                                                                                 Barry G. Adams
+       1   INPUT"BQ";A:POKE532a0,A:It]FUT"3A";B:PDKE53281 ,B: INPUT                                                 Fred eric Ion, New Brunswick
+           "T";C:PQKE646,C:GOTO1
+                                                                                                                                           Canada
+
+           Simply input numbers 0-15 from your color chart when
+   prompted.                                                                 Father-and-Son Award
+                                                        David Gaul den
+                                                                                   T=AUSIS=15I:S-S'ABS(S<>15)-(SO15(:S=S*ABS(S<I6):B=B
+                                                        Columbus, OH                •T:B=B*ABS(B< 16)
+                                                                                    POKE5328!,S:POKES3280,B:PRINT"(SHFT CLHI":FORT-0TO15
+                                                                                    :POKE646,T:PKINT"f4 SPACES [BORDER:";!);
+    Random-Solution Award                                                    ill    PR1KT"12 5PACEs)SCREEN:";S"(2 SPACEsJTEXT:";T:NEXTT:
+                                                                                    FORDT1TO1000:NEXTD:GOTOlfl
+
+                        1 )*255ttl:PBINT"(SHf-r CLRHCTRL 9}"X:POKE3
+            6879, X:FOP.T=1TO45fhm:XT: BUN
+                                                                                   All the combinations of color for the border, back
+     This is the simplest way that 1 know of to display all of               ground and text are displayed, along with the color codes
+   the screen and border colors on my VIC-20. Also, in the                   used to produce each color, to help you duplicate these
+   upper left-hand comer of the screen, the Poke value is                    results in original programs. I rejected the temptation to
+   given.                                                                    submit an even shorter version of this routine, as its useful
+                                                                             ness (the only justification for such a program) would be
+                                                            I till Moffatt
+                                                                             minimal.
+                                                            Barlow, FL
+                                                                                                                               Jerry E. Shepherd
+    Editor's Note: All?
+                                                                                                                             Wesl Valley City, UT
+
+   Most-Persistent-Programming Award                                         10     ?"{SHFT
+                                                                                    TO15:P[SHFT 01 53281 ,S:P(SMFT O153280,[f: PfSHfT 01646,
+   1       AllJ=532afl:A|2)i532Sl:A(3)=646:FORN=0TOi5:POKEA|K),N:                   T
+           INPUTK:rJEXT:G0TOl                                                20     PRINT"BORDER";»;"SCREEN";S;"(CRSR          LF1   TEXT";T;"1CHSR
+                                                                                        LF1
+
+       1 previously sent you two versions of this challenge. This
+   is the one to use—1 promise not to send any more versions.                      My father submitted a three- and four-line routine to an
+      Run the program. Type 1 for border, 2 for background                   swer your challenge. After sending his in, he challenged me
+   or 3 for print, then press the return key repeatedly until the            to come up with something using fewer lines than his. I cre
+   color is right. Then press the next number (to choose                     ated this two-line routine, and since it uses fewer lines, ac
+   border, background or print) and continue. When all col                   complishes the same purpose and uses logic that is easier to
+   ors are right, type 11 and press the return key to exit the               understand, my father suggested I send it in.
+   program. It will print BAD SUBSCRIPT ERROR in 1 and                                                                    Jerry E. Shepherd, Jr.
+   then stop.                                                                                                                Wesl Valley City, UT
+
+
+134 / RUN August 1984

@@ -14,8 +14,8 @@ These files are not yet verified runnable source. Please compare them with the p
 |---|---:|---|
 | deadline_c64.bas | 29 | Deadline, Commodore 64 (continues on page 122) |
 | deadline_vic20.bas | 122–123 | Deadline, VIC-20 |
-| battleship_war_c64.bas | 38–44 | Battleship War, Commodore 64 |
-| beales_buried_treasure_c64.bas | 57–58, 108 | Beale Treasure code, Commodore 64 |
+| battleship_war_c64.bas | 38–45 | Battleship War, Commodore 64 |
+| beales_buried_treasure_c64.bas | 57–58, 108–112 | Beale Treasure code, Commodore 64 |
 | sgda_vic20.bas | 59–60 | Screen Graphics Designing Aid, VIC-20 |
 | sprite_aid_loader_c64.bas | 66–67 | Sprite Aid loader |
 | sprite_aid_demo_c64.bas | 68–69 | Sprite Aid demonstration |
@@ -23,8 +23,10 @@ These files are not yet verified runnable source. Please compare them with the p
 | soundstick_c64.bas | 92 | Soundstick |
 | slide_loader_c64.bas | 98–99 | Slide machine-code loader |
 | slide_game_c64.bas | 100–102 | Slide game |
-| magic_column_examples.bas | 15–16 | Short BASIC examples in the MAGIC column |
+| magic_column_examples.bas | 15–16, 118–120 | Short BASIC examples and tips in the MAGIC column |
 | programming_column_examples.bas | 107–112 | BASIC examples and listing fragments |
+| running_ruminations_color_challenge.bas | 6, 134 | Reader BASIC challenge programs and award examples |
+| commodore_clinic_examples.bas | 114 | Printer and file-handling BASIC examples |
 
 ## Commodore notation
 

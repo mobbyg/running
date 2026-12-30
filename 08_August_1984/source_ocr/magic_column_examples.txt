@@ -1,175 +1,293 @@
-===== PRINTED PAGE 15 =====
-Back in March, we noted that Magic seeks tricks from              the listing. Pressing the stop key will terminate it.
-diverse geographical locations. By now you can see our sor            To load a program while using the Wedge, just get its di
-cery seeking seems somewhat successful—we've printed                rectory entry on screen, then press the stop key. Move your
-tricks from every state in the U.S., not to mention an ever         cursor to the first position on the same line as the directory
-growing group of tricks from other lands. RUN'S {CTRL               entry, then type a slash or an up arrow. Press the return
-2} magic seems to have everyone under its spell, and the            key, and, presto, your program will load. If you used the
-situation shows no signs of {CTRL 9}ing.                            up-arrow key, your program will run automatically.
-  Rumor has it thai even the astronauts run for RUN as                                                               Hiram Rivera
-soon as they CHR$(13) CHR$(19) from CHR$(32), but of                                                                StiUwater, OK
-course we have no way of knowing for sure. We can verify
-the answer to last month's word trick: the hidden incanta                        Disk   buyer's guide—When         buying     floppy
-tion is somersault.                                                 disks, look at the exposed part of the disk around the center
-  This month, Atari users gave us some tricks. So did               hole. Quality disks have a clear or colored reinforcement
-shamans of the Commodore stripe, and here are their au              ring in this area, to protect them from wear caused by the
-gust efforts:                                                       disk drive. Disks without the protective ring might not last
-                                                                    as long.
-
-$AA          Debugging tip—You can check the status of
-                                                                                                               RusseD P. Marsella
-                                                                                                                       Lincoln, RI
-any variable in your program, at any point in the program,
-by pressing the stop key {nor stop/restore!), then typing
-PRINT, the variable name and hitting the return key. The
-                                                                    SAF          Making boots—When you want to easily load
-                                                                    and execute a machine language program, a small Basic
-computer will print the current value of that variable. You
-                                                                    program called a boot can be very helpful. There's a little
-can print as many values as you need, or even change val
-                                                                    trick to bootmaking; its necessity is illustrated in the follow
-ues, then restart your program by entering CONT.
-                                                                    ing program, which will never get to iine 20.
-                                                 Michael Berry
-                                                                    10LOAD"WAND",8,1
-                                                   Kewanee, IL
-                                                                    20SYS49152
-
-!J>Ab           Son of BURROW—For an amazing surprise                 Line 20 will never be executed because the Program
-on your C-64 or VIC, try entering POKE 214,30 while in              mode Load command causes a program to be loaded, then
-Direct mode. Then hold down the CRSR DN key and                     immediately starts executing whatever Basic program is in
-watch what happens. Don't worry, the screen will return to          memory, retaining the values of all variables from the pre
-normal after you've held the key down awhile.                       vious run.
-                                                                      So line 10 will load WAND, then the computer will exe
-                                              David D. Panzer
-                                                                    cute line 10, which will again load WAND and so on, ad in-
-                                                 Ft. Knox, KV
-                                                                    Jinilum, The following program will run properly, since it
-                                                                    includes a test to see whether the Load command has been
-             Scratch remover—The 1541 User's Manual
-                                                                    executed.
-says the following form of the Load command will cause
-                                                                    10 IF TEST = 0 THEN TEST = 1 : LOAD"WAND".8,1
-the last program accessed on the disk to be loaded.
-                                                                    2OSYS49152
-LOAD '""',8
-                                                                      When you type RUN, all variables, including TEST, will
-  This command is also useful in recovering a program file          be set to zero. The If.. .Then will succeed, TEST will be set
-inadvertently scratched, providing no other programs have           to I and WAND will be loaded. When line 10 is executed
-been accessed from that disk since the deletion occurred.           again, the If.. .Then will fail, so control will transfer to
-This worked very well with my VIC-20 and should work
-                                                                    line 20 and the SYS will be performed.
-equally well for the C-64. To test this trick, try the following.
-                                                                                                                    Errol L iso lib fie
-• Set up a short test program.
-• Save the program to disk.                                                                                    Salt Lake City, UT
-• Execute the Verify command to ensure the disk copy is
-all right.                                                          $BO          More on connectors—Male pc edge connec
- • Type NEW to delete the program from RAM.                         tions for the expansion ports can be made from pc bread
-• Delete the disk version of the program.                           boards. For the VIC-20, Radio Shack bread-board
-• List the disk directory to verify the program has been            276-152, 44-pin, .156 spacing will fit perfectly.
-deleted.                                                               For the 64, Vector makes a bread-board, 3719-1, which
-• TypeLOAD"*",8                                                     has 72 pins on .100 inch spacing and can be cut down to fit.
-• Type     LIST to    verify that    the   program has      been    Another source of expansion-port connectors is blown car
-recovered.                                                          tridges (see your dealer).
-  Now the program is ready to save to disk again,                                                               William C. LaRue
-                                                 0. F. Brissctte                                                        Boise, ID
-                                                 Pawtucket, Rl
-                                                                    J))D 1       Saving machine language—You do not need a
-$ AD Wedge tricks—When using the C-64 Wedge,                        monitor program to save a machine language program or
-if you hit the space bar while listing your directory, the          block of data stored in RAM. First determine the starting
-scrolling will stop. Hitting the space bar again will resume        and ending addresses of the memory block you wish to
+===== PRINTED PAGE 118 =====
+program      returns their three-letter abbreviations.   Simple
+                                                                   changes will make the program return the numeric form of
+                                                                   the month, or even its fully spelled name. Of course, the
+                                                                   technique isn't limited to months of the year, but can be used
+                                                                   in a wide variety of sit uations.
+                                                                                                                  i-i11lie Johnson)
+                                                                                                               Albuquerque, NM
 
 
-                                                                                                               RUN August 1984 / 15
+                                                                                   (il ! trick -Sometimes you might want to dis
+                                                                   play a screen for a certain length of time by using a
+                                                                   For...Nexi loop. But other times you may not want to
+                                                                   waste time waiting for the loop to end. The following code
+                                                                   allows a prc-timcci wait to be terminated by a keypress.
+                                                                   100 FOB 1 = I TO 500 : GET AS : IF AS-"" THEN NEXT
+                                                                   1II) Continual ion goes Mere.
+
+                                                                                                                Stan Tomasevich
+                                                                                                                  Lexington, KY
+  (from p. 16)
 
 
-===== PRINTED PAGE 16 =====
-save, then add 1 to the ending address. Poke the low and         printer will slop, with the lighted paper advance button
-  high bytes of the starting address (HI = INT(AD-                 flashing an Out of Paper warning.
-  DRESS/256); LO = ADDRESS -256*HI) into memory                       To get the rest of your lines on the paper, simply slip a
-  locations 43 and 44. (The low byte goes into 43 and the high     blank sheet in the paper feed behind the sheet you're print
-  byte goes into 44.)                                              ing to. Make sure the left side lever is set to the friction po
-    Nexi, Poke the low and high bytes of the end address in        sition and feed the spare sheet as far as you can. Now press
-  to memory locations 45 and 46, respectively. Finally, save       the blinking paper advance button. Printing will continue,
-  the block with the usual Basic command: SAVE"program-            and you'll have all your lines on a single sheet.
-  name",8. When the Save is finished, you must reset your                                                            Don Morgan
-  computer, since your Pokes have hopelessly upset some im                                                         Parsippany, NJ
-  portant Basic pointers.
-                                                     J. Winnie                 1526 printer tip—When using the 1526 printer
-                                                      Kila, MT     and the 1541 disk drive, there is a tendency for the disk
-                                                                   drive to hang up with a Searching for XXX message on the
+  on the screen, type RUN and !iit ihe return key. Remem
+                                                                   SBD             For.. .Next tip—When using Basic, you must
+                                                                   be very careful with the following.
+  ber, if ihe Run command is on the last line, il will scroll
+                                                                   10FORH-1TO20
+  everything up one line.
+                                                                   20 NEXT H
+     This program works well when added to "Spriien Up!"
+                                                                   30 PRINT H
+  (RUN, February 1984) to make a hard copy of the sprites
+  you design.                                                        The final output, which you might expect to be 20, will
+                                                                   be 21. Nol only will that value be printed, but every time H
+                                                  David Lulz
+                                                                   is called, until it is changed, the value 21 will be returned.
+                                            Cave Creek, AZ
+                                                                                                              Russell P, Marsclla
+                                                                                                                      Lincoln, RI
+                 Random   numbers—Type     in   the    following
+  program and run it a few times. Each time you run the pro
+  gram, write down the numbers. Now turn off your com
+                                                                   $BE             REMarkabie idea—As your program collec
+                                                                   tion grows, it becomes impossible to remember where you
+  puter and do it again. You might be surprised by ihe re
+                                                                   got each program. This, of course, can be frustrating when
+  sults, which show an identical sequence of numbers each
+                                                                   you musi know who wrote a program or when you must
+  time.
+                                                                   look up the magazine article that contains the documenta
+  IOI:OR A = 1TO6: D = INT(RNU(ir]«)) : PRINT B: NEXT              tion. A simple solution is habitually to include source infor
+    Change the RND(l) to RND(O), then repeat all your              mation in a low-numbered REM statement. For example:
+  steps. You'll see that a zero value in RND's argument            0 REM •• RUN. AUGUST 84, PAGE 10 "
+  makes for a lot more randomness. Positive values should
+                                                                                                               Charles L. Moore
+  be used as arguments for RND only when you want the
+                                                                                                                    Fairfield, \ I
+  scries of numbers to repeat, as in testing a program.
+                                                      Ian Lander
+                                                                                   Screen Poke hint—When you assign variables
+                                                Kalispell, Ml      to the screen position of a character, and use the common
 
-  $B2           Improved automatic Save routine—When you
-                                                                   screen, Noihing seems to help except turning the system off
-                                                                   and back on.
-  are developing a program and regularly putting new ver
-                                                                     I've found the trouble to be with the sequence in which
-  sions onto the disk, you can automate saving and backing
-                                                                   the various units are turned on. The manuals recommend
-  up by using the following lines.
-                                                                   you turn the computer on last, but if you have this prob
-  59999 END
-                                                                   lem, disregard the manuals and turn the printer on last. For
-  60000 PN$ = "proeramnami:":OPEN 15,8,15
-                                                                   me, that is the secret to avoiding disk hangups.
-  60010 PR[NT,¥l5,"S0:" + PNS + ".BKUP>'
-  60020 PRINT ff!V'R0:11 + PNS+ ".BKUP = " +                                                                 Barney H. Roberts
-          PNS                                                                                                      Huntsville, AL
-  60030 CLOSE !5
-  60040 SAVE PNS.8                                                 SB7           ML monitor hard copy—The following simple
-    When you're ready to save your latest version, just enter      line will cause a machine language monitor's output,
-  GOTO 60000. Lines 60000-60020 will rename the previous           prompts and all, to be printed on your printer.
-  ly saved version as a backup, and line 60030 will put the        OPEN 4,4 : CMD4 : SYS xxxx : PRINT*! : CLOSE4
-  current version onto the disk. Of course, "programname"
-                                                                   The xxxx refers to whatever SYS number activates your
-  must contain eleven or fewer letters.
-                                                                   monitor. When you press the return key, screen output will
-                                                 James Llanos      be directed to the printer instead.
-                                                Ketchikan, Ah         I've used this with Hesmon, Minimon, Micromon, Mon
-                                                                   itor SOCOO, Monitor $8000 and Supermon64.Vl, all with
-  SB3           Defeating program protection—If you ever try       excellent results. With Supermon, and perhaps with others,
-  to list a program and the listing terminates suddenly with an    you must first run the monitor, exit back to Basic with the
-  empty REM statement followed by a Syniax error, the              X command, then use the command line above.
-  cause is a shifted L following the REM. You can clear up
-                                                                                                                      Dale Sowed
-  the list disable by moving the cursor to the colon, then using
-                                                                                                                   Senatobia, MS
-  the space bar to delete the colon and the REM.
-    Your program should then list perfectly, and unless the
-  program protector was especially sneaky, it should run per       SB8         Easy Script trick—Working with Easy Script,
-  fectly, as well.                                                 I have learned to appreciate more and more the power of
-                                                                   this program. It even plays music! To hear it, go into Com
-                                                   Paul James
-                                                                   mand mode by pressing the fl key. Once in the Command
-                                                Cleveland, TN
-                                                                   mode, hold down the CTRL key while you press the 3 key.
-                                                                   Incredible!
-                Printer hint—When you know you will be
-                                                                                                                   Steven Cavener
-  making a printed copy of a program you are writing, use
-                                                                                                            Oklahoma City, OK
-  character codes (CHRS) for such functions as Screen Clear
-  and CRSR DN, so your printout will not be muddled with
-  unreadable black dots.
-                                                                   $B9           Screen dump—The following short program
-                                                                   works on a C-64 with an Alphacom printer, but should also
-    Screen Clear, for example, would be PRINTCHR$(147).
-                                                                   work or be easily adapted to other printers.
-  It may cost a bit more memory, but it will make your pro
-  gram easier to read and debug.                                   10 OPEN4,4,7:FORN = HE4TO2023:P = PEEK(N)
-                                                                   20 1FP< 32ORP >95THENP = P + 64:OOT040
-                                                 D. Mataconis
-                                                                   301I'P>63ANDP<96THENP = P + 32
-                                               Piscalaway, NJ      40 PRINT#4,CHR$(P);:NEXT:CLOSE4
+  $BB          Input hint—The ominous appearance of
+                                                                   S = X + Iscrcen width] * Y
 
-                                                                     In the Open statement, the 7 calls for upper-/lowercase
-                1526 printer tip—One advantage of the Com          mode. An 8 here will print the uppercase /graphics mode.
-  modore 1526 printer is that it can be used with single sheets    The If.. .Then statements convert screen codes to ASCII
-  of paper. But you may not get as many lines on a single          codes.
-  sheet as you do when you use fanfold paper and tractor             The program can be typed in or loaded and then run off
-  feed.                                                            the screen with the cursor. Compose anything you desire
-    When you get towards the bottom of the single sheet, the
-                                                                                                            (continued on p. 118)
+  ?REDO FROM START can be unsettling to the user who               the X and Y lake 14 bytes of memory, and the math slows
+  doesn't realize that (he computer merely wants numeric           down the computer.
+  rather than string input (or vice versa). The following             Instead, use only one variable, for example, S. Add or
+  routine allows a program to accept inputs in cither form,        subtract one to move horizontally, and add or subtract
+  displaying them in a chosen format. The technique permits        (screen width) to move vertically. It's faster, and it can save
+  flexibility in data entry, while ensuring that the output is     needed memory in a small VIC. The screen width is, of
+  standardized.                                                    course, 22 in a VIC and 40 in a C-64.
 
-16 / RUN August 1984
+  100 INPUT "M0NTH";M$                                                                                          Timothy C. Shea
+  110 FOR M = I TO 13 : READ MO$                                                                                  Burlington, VT
+  I201FLEFTS(MS.3) = MOSTHEN 150
+  130 IF VAUMS) = M THEN 150
+  140 NEXT                                                                         Custom character trick—When using custom
+  150 PRINT MOS                                                    characters on the VIC, you can also use the regular charac
+  160 PRtNTiRESTORiiiGOTOltt)                                      ters at will, just by printing their reversed versions. To
+  170 DATA JAN,FEB,MAR,APR.MAY,JUN,JUL,AUG,SEP.OCT,                prove it, type in POKE 36869,255 to get into Custom Char
+     NOV,DEC,???                                                   acter mode.
+     In my example, months can be entered in numeric or               As you subsequently press keys, you'll see whatever ran
+  alphabetic form and abbreviated or spelled in full, and the      dom RAM patterns make up your pseudo-custom char-
+
+
+118 / RUN Augusi 1084
+
+
+===== PRINTED PAGE 119 =====
+actcrs. Now press (CTRL 9} to put the VIC into Reverse                inal line number and its following space, you'll have to add
+mode, and nolice that the keys print their normal characters.         spaces to the beginning of the line before you type in the
+                                                      Joseph Chan     new line number. The original line will automatically return
+                                                 Bamnglim, Rl         to its original format.
+                                                                                                                    Glenn Duvison
+$C1         Reverse field hint—When working on a pro                                                                   Aurora, CO
+
+gram that uses reversed lettering, you don'! have to use the
+CTRL 9 reverse field symbol inside quotes to enable the Re            $C7          Entering long lines—Entering the 80th char
+verse Held mode. POKE I99,l will cause the subsequent                 acter on a C-64 program line (or the 88th on a VIC line) can
+printing (o be in reverse field. POKE 199,0 will undo the re          be mighty frustrating. As soon as you type it in, the cursor
+verse, as will printing a return.                                     jumps down to the next line, where pressing the return key
+                                                                      fails to enter what you just typed.
+                                                        Paul James
+                                                                        There are two ways around the problem. The first is
+                                                 Cleveland, TN
+                                                                      simply to move your cursor back to the program line, then
+>|)v4a       Lining up numbers—There are many ways to                 press the return key. The second is to leave out some
+format numbers, which in the noncomputer world arc al                 character short of the 80th, such as character number 75.
+                                                                      Then, after you're done with number 80, the cursor will still
+ways lined up according to the position of their decimal
+                                                                      be on the line you want. Just move it back to where you left
+points, but which computers love to left justify. The fol
+                                                                      out the character, use the insert key to open up a space and
+lowing is a simple program to align Ihe decimal points in
+                                                                      type in the missing character. Then, when you press the
+numbers containing from one to three digits:
+                                                                      return key. the line will be entered perfectly into memory.
+10 FOR [-9 TO 109 STEP SO
+20 PRINT SPC<ABS{I< 100)) SPC{ABS<[< 10» 1
+                                                                                                                   I'hilip J. Tentes
+                                                                                                                      BLsmark, ND
+30 NEXT 1
+
+  This is useful when printing highly variable numbers lo
+a particular screen location and, of course, when printing                         Flagrant patriotism—Enter this one-liner:
+out columns of numbers.                                               I PRINT "pspacesSSCTRLRJiCTRl. i}(n spaccsSiCTRL 8}
+
+                                         Roy E. Kannaday, Jr.          (12 spaeesHCTRL 3}{H spates }":POKE S3280,ltPOKB53281,l:
+                                                      Littleton, CO    GOTO1
+
+                                                                         Now nm the program, count to ten and press the stop
+             Joystick trickery—With an Atari-style joystick           key. Then use your cursor controls and the space bar lo
+in port 1, you can slow down screen printing by moving the            wipe out the Break and Ready messages. Press [CTRL 2]
+joystick to the left. This duplicates the action of the CTRL          and see the flag of Belgium. Anyone for the Union Jack?
+key and is very useful when reading long program listings.
+                                                                                                                             R. Rock
+                                                  Mike Zuerldn                                                   Montgomery, AI.
+                                                       Casper, WV
+
+                                                                                   Binary to decimal converter—This one-liner
+          Typing tip—If you are a one-handed typist,
+                                                                      will handle any length number you wish to input. In addi
+you know that it's difficult to use the CTRL RVS key, be
+cause it slows you down. Well, now you need only one
+                                                                      tion, if you change the *2tX in the middle of the line to
+                                                                      *8tX it will handle any length octai number. (To fit the
+hand, and you don't have to stretch clear across the key
+                                                                      converter on one line, you must abbreviate most of its
+board.
+                                                                      keywords.)
+  Just press the CTRL and R keys. It works in or out of
+Quote mode, and it's very handy if you are using your band
+to spot text on a listing.
+                                                      Doug Han ley      Adding the following two lines gives you a working
+                                                 Las Vegas, NV        routine.
+                                                                      1 INPUT"HINARY#";BS
+             Keyboard        tip—If   you've   just    accidentally   3 PRINT D
+deleted a line and the full line is still on the screen, just move                                                  Frank Williams
+the cursor up to the line number and press the return key.                                                              Tucson, AZ
+The line will be added back into the current program in
+memory, at the appropriate position.
+                                                 Glenn Davison
+                                                                      $CA Choosing—To allow easy choice of either key
+                                                                      board or joystick input, you can use the following method.
+                                                       Aurora, CO     First, insert line 100 during the start of the game.
+                                                                      100 P - 1: INPUT "JOYSTICK (J) OR KEYBOARD (K)";AS:
+$wO          Moving program lines—If you need to move a                  D?A$«"K"THENP-2
+line from one place in a program to another, first list ihe
+                                                                        In a single line, you have requested input, limited the
+line you wish to move; next, move the cursor up to the line
+number and type the new line number over the old one;
+                                                                      value of P to either 1 or 2 and set a default value of P = 1 if
+                                                                      any key other than K is pressed.
+then press the return key. Finally, delete the original line by
+typing only the Sine number and pressing the return key.                To check for movement, simply insert line 200.
+  Caution: If the new line number is longer than the orig             203 ON P GOSUB 50.75
+
+
+
+                                                                                                               RUN August 1984 / 110
+
+
+===== PRINTED PAGE 120 =====
+50,000T                                            I fere Llie joystick subroutine lies at line 50 and the key
+                                     COMAL USERS!                                           board subroutine starts at line 75. Line 200 is an ofien-over-
+                                                                                            looked form of branching, yet i( uses less space than the
+                 YOU ARE INVITED TO JOIN THEM
+                                                                                            usually encountered
+                                                                                            200 IF P = ] GOSUB 50
+     The ENHANCED comau pak Indudts
+                                                                                            21Q1FP-20OSUB75
+     • LOGO           Turtle Graphics
+     ■ AQ Graphics and Sprite Commands                                                        Note that by placing the invoked subroutines near tlie be
+     • Run-lime Compiler                                                                    ginning of the program, you'll speed up the execution time,
+     • FAST Program Execution                                                               which is important for subroutines called as often as these
+     • Print U^ing AuTo FormaTling
+     • Progrom Structures
+                                                                                            usually are.
+     • Lony Variable Names                                                                                                                      Sieve Hite
+     • Local and Globol Vonubles
+                                                                                                                                                         LA
+     • Paiumpror Passmg
+     • Auto Una Numbering Nenurn
+     • Morqe Progrtim Segments                                                                         Binary one-liner—This lists the binary number
+     • Stop Key Disable Enablo
+     PLUS
+                                                                                            sequence from 0000 to 1111 using nested loops. The num
+     • Pockttt Reference Card                                                               ber of loops can be changed for the required number of
+     • COMAL Information Booklet                                                            bits, which may increase the number of program lines. The
+     • Mony Sample Programs
+     • Help f \\o<- Errors File                                                             program is:
+
+     ALL FOR ONLY $19.95                                                                    l0FORA=0TOl:EORB-BrOl:FORC«arOI:FORD-Crroi:
+                                                                                              PRINTAAC;D*(BXT:NEXT:NEXT:NEXT
+     Far CofnmDdarp 64" wifh 1541 rJf.V drive
+     AliO avnilnblo           COMAL IODAI ncwiloltcr $14 SS per year • Sample
+     COMAI TODAY S3 • COMAl Handbook Slii 95 ' Beginning COMAL                                                                            Lee G. Hiilphen
+     S19.af> • Toundaltons Ir* Computer Studies with COMAL
+     S19 15 • Strudured Programming with COMAL S2J 95 • Captain                                                                             Opdmi.sas, LA
+     COMAl Gall Organized SI9 95 • A marching duk for eath booh is
+     SI'95 each
+       Send (heck or Money O'der pli/5 S2 handing to COMAL Users
+    Group       USA           Limned    5501 Grovelond Ter   Madimrl. VJ\ 53716             3>w w          Operating tip—Write any numbers you use re
+     phonp      {bOS) 717 «37.                                                              peatedly on a wee piece of masking tape and .stick them to
+     t Miimg1»d        i Vi-mmi 0 U include b-n ol LOGO bin ol PA5CAI b°M ol                the top of your keyboard. (Now let's see.. .is it SYS49I52
+     BA1K.    .ill in nil.'
+     rifAOf MAKWS Coiiin'nripif *pj jil Cnnworiore EtKirgnJct lid . Caplrjm COWAL o         or SYS49512? Let me consult my wee tape!)
+     COMAl U,iv> GiEiup U5 A      Ilii
+                                                                                                                                             Muriun Hatch
+                                                                                                                                           Las Lnnas, NM
+Circle 197 un fleaoer Ser.ici:
+
+
+
+                                                                                                           Naming programs—When you write a long
+                         64K                 IVIEIVIORY
+                                                                                            program, it's a good idea to use a short name on the disk
+                                                                                            until you finish the program. It's faster and easier to type in
+                                                                                            a short program name. You can rename ii after you finish
+                              F0F1                               FOR                        the program.
+                              C-64                              VIC-20
+                       OWNERS                                 OWNERS                                                                       Jimmy Burrows
+                                                                                                                                            Cheyenne, OK
+
+
+                                                                                                           Data file titles—When you search through a
+                                                                                            cassette using the Verify command, and try to find a certain
+                                                                                            program or data file, you're unable to differentiate be
+          ■ NOW YOU CAN HAVE ALL TML: POWER UF THIS MEMORY POO EITHER                       tween them because the computer displays each on the
+      THF "COMMODORE 64 OH TUP -VIC-2D PLUGS OIHECTLV INTO VGUH (iK-
+      P AN SI ON PORT                                                                       screen in the same way. This makes it impossible to know
+      ■   LEICO HAS ADAPTED THE POPULAR 6<1KV MEMORY EXPANDEL1 FOR                          which are programs and which are Hies.
+      USEUNrHEC64 USETHIStXTHAMbMOHY TO STORE DATfi MACHINE
+      LANGUAGE PFSOGOAMB ETC                                                                  One solution is to save programs as before, but to write
+      B4KV
+      64 Ki:
+                 FOR THE VIC
+                 FUFITHFC 64
+                                                                                  $109.35
+                                                                                   133.95
+                                                                                            data files with titles in reverse characters. For example:
+
+      ALSU NEWLY PELEASrt! HtUM t FTCO
+                                                                                            OPEN l,l,l."(RV3 0N)naineofflle"
+          • hum AccEssonv fliii our g^ikv to make it easy to program                          Then, when you search through a cassette, program
+      basic to use all MrMonv available                   ^stalled new or added
+      TO THE LETCO B4KV                                                    $P9 95           names arc in normal type and data tiles are in reverse char
+          • DELUXE ■l-SLDT EXPANSION CHASSIS WITH EXPERIMENTERS
+      SLOT FOR BLOCK ADDRESS CHANGES SEPARATE POWER SWITCHES                                acters.
+      FUSE AND A HESET BUTTON FOR THE "VIC.             139 95
+       ■ CUSTOM PLASTIC CASE TO FIT ■VICSEXPANSION SLOT GREAT                                                                              Jim E. Newton
+      FOR YUUR CREATIVE HOME PROJECTS HAS HOLE FOR OIP SWITCH
+      7Vi"«6M ■ 'Vi« INO HOARD)                            IS 95
+                                                                                                                                      Mississippi State, MS
+      WRITL
+      LETCO, DEPT. RNE                                                                                     Word     trick—In   the   introduction   to   this
+      LEADER ELECTRONIC TECHNOLOGY CO.
+      7310 WELLS RD.                                                                        month's column, the sentence following the word "somer
+      PLAIN CITY. OHIO 430B4                                                                sault" contains a hidden secret. Clues can be found in the
+      OR CALL 1-C14-B73-4410
+                                                                                            las! sentence of the introduction, as well as in both .sen
+     WF iccroT visa MasrERCsnn. check on mqnev oupffi fan chabgf oboebs
+     PLEA5[ (NCI une BCCI HO . f-f DATE AN[) SIGN                                           tences of this month's word trick.
+                              90 DftY [ IMIT DwnnBBfJTV ON Ml. OBODUCtS
+                                     D«iOPfsmrNis add 5% ^ftifs tak                                                                                  L.F.S.
+      ■ nro    tm orcnii         ivc
+
+
+
+
+120 I HUN August 1984
